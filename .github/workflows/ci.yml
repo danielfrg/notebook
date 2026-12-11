@@ -61,6 +61,10 @@ jobs:
 
       - name: Typecheck
         run: pnpm types:check
+        env:
+          # svelte-check reads vite.config.ts, whose Laravel plugin refuses to load on CI
+          # unless it is told this is not a dev server.
+          LARAVEL_BYPASS_ENV_CHECK: 1
 
       - name: Lint and format
         run: pnpm check
