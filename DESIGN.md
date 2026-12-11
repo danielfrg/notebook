@@ -10,9 +10,9 @@ The note carries the interface. Notebook is a two-column shell: a resizable, col
 
 ## Theme and the shared design system
 
-`frontend/src/design-system/` is synced from the shared design-system repo (theme tokens and components, plus the `theme-toggle` component) and is never edited by hand. A change to it is made in that repo, synced, and then committed here.
+`resources/js/design-system/` is synced from the shared design-system repo (theme tokens and components, plus the `theme-toggle` component) and is never edited by hand. A change to it is made in that repo, synced, and then committed here.
 
-- `main.ts` imports the synced `theme/tokens.css`, `theme/components.css`, and each used custom component's CSS first, then `app.css`, then `editor.css`, so app rules win ties with the theme.
+- `resources/js/app.ts` imports the synced `theme/tokens.css`, `theme/components.css`, and each used custom component's CSS first, then `app.css`, then `editor.css`, so app rules win ties with the theme.
 - `app.css` starts with `@layer ui-sdk;` and holds layout and Notebook-specific pieces. It may adjust a control's layout (width, spacing), never its look. It loads after the theme, so it wins ties with theme rules; prefer tokens and class selectors over `!important`.
 - Use tokens (`--ink`, `--muted`, `--line`, `--space-*`, `--radius-*`, `--mono`), never palette literals in app or editor styles. The editor reads semantic tokens plus the `--nb-*` tokens defined in `app.css`.
 - Use ui-sdk components for controls (`Button`, `Input`, `Menu`, `SegmentedControl`, `Toolbar`, `Dialog`, `AlertDialog`, `Command`, `Drawer`, `Resizable`, `Toast`). Do not hand-roll a `role=` pattern the library ships. Local components (`Modal`, `Spinner`, `Kbd`) cover only what it does not.
@@ -51,7 +51,7 @@ Use Svelte 5 runes, typed props, and callback props. Keep local components for a
 - Do use semantic tokens and ui-sdk components.
 - Do keep the note readable, save state visible, and keyboard focus clear.
 - Do preserve desktop and phone layouts and recoverable errors.
-- Don't edit `frontend/src/design-system/` or add palette literals to application or editor styles.
+- Don't edit `resources/js/design-system/` or add palette literals to application or editor styles.
 - Don't use monospace or uppercase styling for the wordmark or note title.
 - Don't add decorative shadows, press movement, or a pane-sized editor focus ring.
 - Don't reformat Markdown or alter text the user did not edit.

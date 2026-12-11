@@ -23,17 +23,19 @@ docker run -it \
 ```
 
 - Open [http://localhost:8080](http://localhost:8080)
-- The container runs as UID/GID 65532, which needs write access to the mounted vault
+- The container runs as UID/GID 65532 unless told otherwise; its user needs write access to the mounted vault
+- The root filesystem can be read-only: the app writes nothing outside the vaults
 
 Published images support Linux AMD64 and ARM64. `latest` tracks `main`.
 
 ### Standalone
 
-Build a single executable with `just build` (see [Development](#development)),
-then run:
+Build the frontend assets and the release binary with `just build` (see
+[Development](#development)), then run it from the repository, where `public/` and
+`resources/` are:
 
 ```zsh
-NOTEBOOK_VAULTS=notes=$HOME/notes ./notebook
+NOTEBOOK_VAULTS=notes=$HOME/notes SERVER_PORT=8080 ./target/release/notebook
 ```
 
 Open [http://127.0.0.1:8080](http://127.0.0.1:8080).
@@ -47,8 +49,7 @@ may also contain `_` and `-`, and is at most 32 characters.
 Live Preview renders notes immediately when opened and reveals Markdown markers
 at the cursor while the editor is focused; `Mod-e` switches
 to Source mode. Changes save automatically, and a note that changed on disk in the
-meantime shows a conflict instead of being overwritten. API documentation is at
-`/api/docs`.
+meantime shows a conflict instead of being overwritten.
 
 Use the **+** menu beside search to create a note or folder. A note or folder's actions
 menu offers rename and delete; delete moves it to the vault's hidden `.trash`.
@@ -65,7 +66,7 @@ Live Preview; remote images remain links. Tables remain Markdown text.
 
 The theme control switches between dark, light, and system appearance, and the app
 starts in dark until a choice is saved. The look comes from the shared design
-system (the Cadence theme on ui-sdk). `frontend/src/design-system/` is synced from
+system (the Cadence theme on ui-sdk). `resources/js/design-system/` is synced from
 that repo and is never edited by hand.
 
 ### MCP
@@ -95,41 +96,42 @@ excluded with `NOTEBOOK_MCP_EXCLUDE`; exclusions apply only to MCP.
 
 | Variable                     | Default                                         |
 | ---------------------------- | ----------------------------------------------- |
-| `NOTEBOOK_ADDR`              | `127.0.0.1:8080`                                |
 | `NOTEBOOK_VAULTS`            | required: `name=/path` entries, comma separated |
 | `NOTEBOOK_READONLY`          | `false`                                         |
 | `NOTEBOOK_MCP_WRITE`         | `false`                                         |
 | `NOTEBOOK_MCP_EXCLUDE`       | unset (MCP can read every visible note)         |
 | `NOTEBOOK_MCP_ALLOWED_HOSTS` | unset (MCP allows localhost only)               |
-| `NOTEBOOK_API_TARGET`        | `http://127.0.0.1:8080` (frontend dev proxy)    |
+| `SERVER_HOST`                | `127.0.0.1` (the image sets `0.0.0.0`)          |
+| `SERVER_PORT`                | `8000` (the image sets `8080`)                  |
+| `APP_KEY`                    | unset (a key is made at startup)                |
 
-Liveness is `/healthz`; readiness is `/readyz`.
+Settings that cannot be read, or a vault that is not there, stop the app from starting.
+Liveness is `/healthz`; readiness is `/readyz`. Both answer on any host.
+
+The JSON API is under `/api/vaults`. A request that changes something needs the header
+`X-Notebook: 1`, and a JSON body if it has one.
 
 ## Development
 
-Requires Go 1.27, Node 26, pnpm 10, and just.
+Requires Rust 1.99 or newer, Node 26, pnpm 10, and just.
 
 Create a local configuration and vault once:
 
 ```zsh
 cp .env.example .env
 mkdir -p vaults/notes
+just install
 ```
 
-Start the API and Frontend in two terminals:
+Start the app server and the Vite dev server together:
 
 ```zsh
-# Terminal 1:
-just install
-just api
-
-# Terminal 2:
-just frontend
+just dev
 ```
 
-Open [http://127.0.0.1:5173](http://127.0.0.1:5173). Vite proxies API requests
-to the Go server. Run `just check` before sending changes. See `AGENTS.md` for
-project structure and conventions.
+Open [http://localhost:8000](http://localhost:8000). The server restarts when the Rust
+code changes and the page reloads when the frontend does. Run `just check` before
+sending changes. See `AGENTS.md` for project structure and conventions.
 
 ## Build
 
@@ -138,11 +140,12 @@ just build
 ```
 
 ```zsh
-just image-check
+just smoke
 ```
 
-The image check uses a temporary synthetic vault to verify embedded assets,
-API writes and revision conflicts, exact BOM/CRLF preservation, MCP exclusions,
-restart persistence, and trash. It requires Docker, Go, Python 3, and curl;
-Linux bind-mount cleanup may require sudo. GitHub Actions runs this check on
-AMD64 and ARM64 before publishing to GHCR.
+The smoke check builds the container image and runs it the way it is deployed: a
+read-only root, not root, and a temporary synthetic vault mounted. It verifies the page
+and its assets, API writes and revision conflicts, exact BOM/CRLF preservation, the write
+guard, MCP exclusions and write tools, the files left on disk, restart persistence, the
+trash, another user id, read-only mode, and a graceful stop. It requires Docker, Python 3,
+and curl. GitHub Actions runs this check on AMD64 and ARM64 before publishing to GHCR.
