@@ -1,0 +1,559 @@
+{
+ "bools": [
+  {
+   "value": "true",
+   "bool": true,
+   "error": ""
+  },
+  {
+   "value": "false",
+   "bool": false,
+   "error": ""
+  },
+  {
+   "value": "1",
+   "bool": true,
+   "error": ""
+  },
+  {
+   "value": "0",
+   "bool": false,
+   "error": ""
+  },
+  {
+   "value": "t",
+   "bool": true,
+   "error": ""
+  },
+  {
+   "value": "f",
+   "bool": false,
+   "error": ""
+  },
+  {
+   "value": "T",
+   "bool": true,
+   "error": ""
+  },
+  {
+   "value": "F",
+   "bool": false,
+   "error": ""
+  },
+  {
+   "value": "TRUE",
+   "bool": true,
+   "error": ""
+  },
+  {
+   "value": "FALSE",
+   "bool": false,
+   "error": ""
+  },
+  {
+   "value": "True",
+   "bool": true,
+   "error": ""
+  },
+  {
+   "value": "False",
+   "bool": false,
+   "error": ""
+  },
+  {
+   "value": "yes",
+   "bool": false,
+   "error": "strconv.ParseBool: parsing \"yes\": invalid syntax"
+  },
+  {
+   "value": "no",
+   "bool": false,
+   "error": "strconv.ParseBool: parsing \"no\": invalid syntax"
+  },
+  {
+   "value": "on",
+   "bool": false,
+   "error": "strconv.ParseBool: parsing \"on\": invalid syntax"
+  },
+  {
+   "value": "tRue",
+   "bool": false,
+   "error": "strconv.ParseBool: parsing \"tRue\": invalid syntax"
+  },
+  {
+   "value": " true",
+   "bool": false,
+   "error": "strconv.ParseBool: parsing \" true\": invalid syntax"
+  },
+  {
+   "value": "2",
+   "bool": false,
+   "error": "strconv.ParseBool: parsing \"2\": invalid syntax"
+  },
+  {
+   "value": "y",
+   "bool": false,
+   "error": "strconv.ParseBool: parsing \"y\": invalid syntax"
+  }
+ ],
+ "excludes": [
+  {
+   "value": "",
+   "excludes": null,
+   "error": ""
+  },
+  {
+   "value": "  ",
+   "excludes": null,
+   "error": ""
+  },
+  {
+   "value": "notes:Private",
+   "excludes": {
+    "notes": [
+     "Private"
+    ]
+   },
+   "error": ""
+  },
+  {
+   "value": "notes:Private/**,work:Meetings",
+   "excludes": {
+    "notes": [
+     "Private/**"
+    ],
+    "work": [
+     "Meetings"
+    ]
+   },
+   "error": ""
+  },
+  {
+   "value": " notes : Private/ , notes:**/secret-*.md ",
+   "excludes": {
+    "notes": [
+     "Private",
+     "**/secret-*.md"
+    ]
+   },
+   "error": ""
+  },
+  {
+   "value": "notes",
+   "excludes": null,
+   "error": "exclude \"notes\" must look like vault:pattern"
+  },
+  {
+   "value": "notes:",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \"\" is empty"
+  },
+  {
+   "value": "nope:Private",
+   "excludes": null,
+   "error": "exclude \"nope:Private\" names an unknown vault"
+  },
+  {
+   "value": "notes:/Private",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \"/Private\" must be relative to the vault"
+  },
+  {
+   "value": "notes:a\\b",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \"a\\\\b\" must separate folders with \"/\", not a backslash"
+  },
+  {
+   "value": "notes:a//b",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \"a//b\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "value": "notes:../x",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \"../x\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "value": "notes:a/./b",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \"a/./b\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "value": "notes:Private,",
+   "excludes": null,
+   "error": "exclude \"\" must look like vault:pattern"
+  },
+  {
+   "value": "notes:a:b",
+   "excludes": {
+    "notes": [
+     "a:b"
+    ]
+   },
+   "error": ""
+  },
+  {
+   "value": "notes:Private,notes:Private",
+   "excludes": {
+    "notes": [
+     "Private",
+     "Private"
+    ]
+   },
+   "error": ""
+  },
+  {
+   "value": "Notes:Private",
+   "excludes": null,
+   "error": "exclude \"Notes:Private\" names an unknown vault"
+  },
+  {
+   "value": "notes:  ",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \"  \" is empty"
+  },
+  {
+   "value": "notes:.",
+   "excludes": null,
+   "error": "vault \"notes\": exclude pattern \".\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "value": "work:**",
+   "excludes": {
+    "work": [
+     "**"
+    ]
+   },
+   "error": ""
+  }
+ ],
+ "hosts": [
+  {
+   "value": "",
+   "hosts": null,
+   "error": ""
+  },
+  {
+   "value": "  ",
+   "hosts": null,
+   "error": ""
+  },
+  {
+   "value": "notes.example.com",
+   "hosts": [
+    "notes.example.com"
+   ],
+   "error": ""
+  },
+  {
+   "value": "Notes.Example.COM, 192.0.2.10",
+   "hosts": [
+    "notes.example.com",
+    "192.0.2.10"
+   ],
+   "error": ""
+  },
+  {
+   "value": "[::1]",
+   "hosts": [
+    "::1"
+   ],
+   "error": ""
+  },
+  {
+   "value": "::1",
+   "hosts": [
+    "::1"
+   ],
+   "error": ""
+  },
+  {
+   "value": "2001:db8::1",
+   "hosts": [
+    "2001:db8::1"
+   ],
+   "error": ""
+  },
+  {
+   "value": "https://notes.example.com",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "notes.example.com:8080",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "*.example.com",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "a,,b",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "a,",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "-a.example.com",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "a-.example.com",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "a..b",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "localhost",
+   "hosts": [
+    "localhost"
+   ],
+   "error": ""
+  },
+  {
+   "value": "a_b.example.com",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "notes.example.com.",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "[notes.example.com]",
+   "hosts": [
+    "notes.example.com"
+   ],
+   "error": ""
+  },
+  {
+   "value": "192.0.2.10:80",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "[::1]:80",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "xn--caf-dma.example.com",
+   "hosts": [
+    "xn--caf-dma.example.com"
+   ],
+   "error": ""
+  },
+  {
+   "value": "café.example.com",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  },
+  {
+   "value": "a b",
+   "hosts": null,
+   "error": "MCP allowed hosts must contain exact hostnames or IP addresses"
+  }
+ ],
+ "vaults": [
+  {
+   "value": "",
+   "vaults": null,
+   "error": "at least one vault is required, for example notes=/path/to/notes"
+  },
+  {
+   "value": "   ",
+   "vaults": null,
+   "error": "at least one vault is required, for example notes=/path/to/notes"
+  },
+  {
+   "value": "notes=/vaults/notes",
+   "vaults": [
+    {
+     "Name": "notes",
+     "Path": "/vaults/notes"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "notes=/vaults/notes,work=/vaults/work",
+   "vaults": [
+    {
+     "Name": "notes",
+     "Path": "/vaults/notes"
+    },
+    {
+     "Name": "work",
+     "Path": "/vaults/work"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": " notes = /vaults/notes , work=/vaults/work ",
+   "vaults": [
+    {
+     "Name": "notes",
+     "Path": "/vaults/notes"
+    },
+    {
+     "Name": "work",
+     "Path": "/vaults/work"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "notes",
+   "vaults": null,
+   "error": "vault entry \"notes\" must look like name=path"
+  },
+  {
+   "value": "notes=",
+   "vaults": null,
+   "error": "vault \"notes\" has no path"
+  },
+  {
+   "value": "=/vaults/notes",
+   "vaults": null,
+   "error": "vault name \"\" must match ^[a-z0-9][a-z0-9_-]{0,31}$"
+  },
+  {
+   "value": "Notes=/vaults/notes",
+   "vaults": null,
+   "error": "vault name \"Notes\" must match ^[a-z0-9][a-z0-9_-]{0,31}$"
+  },
+  {
+   "value": "my notes=/x",
+   "vaults": null,
+   "error": "vault name \"my notes\" must match ^[a-z0-9][a-z0-9_-]{0,31}$"
+  },
+  {
+   "value": "notes=/a,notes=/b",
+   "vaults": null,
+   "error": "duplicate vault name \"notes\""
+  },
+  {
+   "value": "notes=/a,",
+   "vaults": null,
+   "error": "vault entry \"\" must look like name=path"
+  },
+  {
+   "value": ",notes=/a",
+   "vaults": null,
+   "error": "vault entry \"\" must look like name=path"
+  },
+  {
+   "value": "a=/x=y",
+   "vaults": [
+    {
+     "Name": "a",
+     "Path": "/x=y"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "0=/zero",
+   "vaults": [
+    {
+     "Name": "0",
+     "Path": "/zero"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "a_b-c=/x",
+   "vaults": [
+    {
+     "Name": "a_b-c",
+     "Path": "/x"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "-a=/x",
+   "vaults": null,
+   "error": "vault name \"-a\" must match ^[a-z0-9][a-z0-9_-]{0,31}$"
+  },
+  {
+   "value": "_a=/x",
+   "vaults": null,
+   "error": "vault name \"_a\" must match ^[a-z0-9][a-z0-9_-]{0,31}$"
+  },
+  {
+   "value": "abcdefghijklmnopqrstuvwxyz012345=/x",
+   "vaults": [
+    {
+     "Name": "abcdefghijklmnopqrstuvwxyz012345",
+     "Path": "/x"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "abcdefghijklmnopqrstuvwxyz0123456=/x",
+   "vaults": null,
+   "error": "vault name \"abcdefghijklmnopqrstuvwxyz0123456\" must match ^[a-z0-9][a-z0-9_-]{0,31}$"
+  },
+  {
+   "value": "notes=/vaults/with space",
+   "vaults": [
+    {
+     "Name": "notes",
+     "Path": "/vaults/with space"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "notes=/vaults/a/../b",
+   "vaults": [
+    {
+     "Name": "notes",
+     "Path": "/vaults/b"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "notes=/vaults/notes/",
+   "vaults": [
+    {
+     "Name": "notes",
+     "Path": "/vaults/notes"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "value": "ñ=/x",
+   "vaults": null,
+   "error": "vault name \"ñ\" must match ^[a-z0-9][a-z0-9_-]{0,31}$"
+  },
+  {
+   "value": "notes=/a;work=/b",
+   "vaults": [
+    {
+     "Name": "notes",
+     "Path": "/a;work=/b"
+    }
+   ],
+   "error": ""
+  }
+ ]
+}

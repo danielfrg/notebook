@@ -1,0 +1,9673 @@
+[
+ {
+  "content": {
+   "text": "---\ntitle: Plan\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "title: Plan"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "title": "Plan"
+  },
+  "values_json": "{\"title\":\"Plan\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "5997f79c60907013583e669ab730673b297888a8be5117fde9caad617b8fc993",
+  "lines": [
+   "---",
+   "title: Plan",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: plan",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: \"Quoted: yes\"\ntags: [a, b]\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "title: \"Quoted: yes\"\ntags: [a, b]"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": [
+    "a",
+    "b"
+   ],
+   "title": "Quoted: yes"
+  },
+  "values_json": "{\"tags\":[\"a\",\"b\"],\"title\":\"Quoted: yes\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "a",
+   "b",
+   "body-tag"
+  ],
+  "revision": "0e33fcd812ce876e588b175669bcac61806079b2ce58547d3adae697ad20386d",
+  "lines": [
+   "---",
+   "title: \"Quoted: yes\"",
+   "tags: [a, b]",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: \"quoted: yes\"",
+   "tags: [a, b]",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags:\n  - one\n  - two/three\n  - \"#four\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tags:\n  - one\n  - two/three\n  - \"#four\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": [
+    "one",
+    "two/three",
+    "#four"
+   ]
+  },
+  "values_json": "{\"tags\":[\"one\",\"two/three\",\"#four\"]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag",
+   "four",
+   "one",
+   "two/three"
+  ],
+  "revision": "118d25dd25c0df53a983e7a074a1a00f7b40af97c721d59b0051385331b4a59f",
+  "lines": [
+   "---",
+   "tags:",
+   "  - one",
+   "  - two/three",
+   "  - \"#four\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags:",
+   "  - one",
+   "  - two/three",
+   "  - \"#four\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: one, two , #three,, \n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tags: one, two , #three,, "
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": "one, two ,"
+  },
+  "values_json": "{\"tags\":\"one, two ,\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag",
+   "one",
+   "two"
+  ],
+  "revision": "e98a5b8c3d93c679f9885dad80ecceeff0cd5352c9fc5d6ad10529ead436a0b5",
+  "lines": [
+   "---",
+   "tags: one, two , #three,, ",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: one, two , #three,, ",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntag: single\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tag: single"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tag": "single"
+  },
+  "values_json": "{\"tag\":\"single\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag",
+   "single"
+  ],
+  "revision": "e02f9cc830df96074f229d537ad4bb411471b5cb1b73ec1a5654c0f739965e25",
+  "lines": [
+   "---",
+   "tag: single",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tag: single",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: 2026\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tags: 2026"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": 2026
+  },
+  "values_json": "{\"tags\":2026}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "2026",
+   "body-tag"
+  ],
+  "revision": "7f0e0863d0120425214573fdfcc979575e3317cb36bc00ae4bc6edc0b88a3693",
+  "lines": [
+   "---",
+   "tags: 2026",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: 2026",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: [1, 2.5, true, null, [nested], {a: b}]\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tags: [1, 2.5, true, null, [nested], {a: b}]"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": [
+    1,
+    2.5,
+    true,
+    null,
+    [
+     "nested"
+    ],
+    {
+     "a": "b"
+    }
+   ]
+  },
+  "values_json": "{\"tags\":[1,2.5,true,null,[\"nested\"],{\"a\":\"b\"}]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "1",
+   "2.5",
+   "body-tag",
+   "true"
+  ],
+  "revision": "d4217e1b036561da36a23087450ff7200166970c42f19764056fd507ed212444",
+  "lines": [
+   "---",
+   "tags: [1, 2.5, true, null, [nested], {a: b}]",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: [1, 2.5, true, null, [nested], {a: b}]",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: {a: b}\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tags: {a: b}"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": {
+    "a": "b"
+   }
+  },
+  "values_json": "{\"tags\":{\"a\":\"b\"}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "fb9eccdc00bfc9ecbc982ec17feb0667e94dab71ccfdbcbf2d3d73729e6d09b7",
+  "lines": [
+   "---",
+   "tags: {a: b}",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: {a: b}",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags:\ntag: x\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tags:\ntag: x"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tag": "x",
+   "tags": null
+  },
+  "values_json": "{\"tag\":\"x\",\"tags\":null}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag",
+   "x"
+  ],
+  "revision": "ffc38f8ae802367daed33c8a47e2e033341bf99745814cf8f974e963d15bd592",
+  "lines": [
+   "---",
+   "tags:",
+   "tag: x",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags:",
+   "tag: x",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: true\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "tags: true"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": true
+  },
+  "values_json": "{\"tags\":true}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag",
+   "true"
+  ],
+  "revision": "4213375aaa07608613660f8b9f011c17c65b56e1838363570f3ebc69d37c452e",
+  "lines": [
+   "---",
+   "tags: true",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: true",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10T00:00:00Z"
+  },
+  "values_json": "{\"date\":\"2026-07-10T00:00:00Z\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a9a2c2f3c90ed6717cbb02940618f9d5a52d79ebd1bef005561d5aa614e4441c",
+  "lines": [
+   "---",
+   "date: 2026-07-10",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10T12:30:00Z\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10T12:30:00Z"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10T12:30:00Z"
+  },
+  "values_json": "{\"date\":\"2026-07-10T12:30:00Z\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "be1ec947a0774ae3bc87ac1cd50c67d844de690254ae1718c2f52b841143d327",
+  "lines": [
+   "---",
+   "date: 2026-07-10T12:30:00Z",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10t12:30:00z",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10 12:30:00\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10 12:30:00"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10T12:30:00Z"
+  },
+  "values_json": "{\"date\":\"2026-07-10T12:30:00Z\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "35f83316ece4af46d44a921f2f2fbabdc2a7e3f097c1cd89c86ff2d31975b2fe",
+  "lines": [
+   "---",
+   "date: 2026-07-10 12:30:00",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10 12:30:00",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10T12:30:00.123456789+02:00\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10T12:30:00.123456789+02:00"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10T12:30:00.123456789+02:00"
+  },
+  "values_json": "{\"date\":\"2026-07-10T12:30:00.123456789+02:00\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0b840f4505f83778bfc70fb8eee1d93013712894fd01a1af2c03299c3a310d46",
+  "lines": [
+   "---",
+   "date: 2026-07-10T12:30:00.123456789+02:00",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10t12:30:00.123456789+02:00",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-7-1\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-7-1"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-01T00:00:00Z"
+  },
+  "values_json": "{\"date\":\"2026-07-01T00:00:00Z\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "7bc8b183770bb04b7fff0e064b1a82f5826a9fc9883771e0ac563929945ac041",
+  "lines": [
+   "---",
+   "date: 2026-7-1",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-7-1",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10t12:30:00-05:30\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10t12:30:00-05:30"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10T12:30:00-05:30"
+  },
+  "values_json": "{\"date\":\"2026-07-10T12:30:00-05:30\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0afde54ee819e383851afb2959f5c3750cdd0d5feb47b20f4c88587bc850ec53",
+  "lines": [
+   "---",
+   "date: 2026-07-10t12:30:00-05:30",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10t12:30:00-05:30",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: \"2026-07-10\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: \"2026-07-10\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10"
+  },
+  "values_json": "{\"date\":\"2026-07-10\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "36a9a9e1fc7ae41613b02a3b2fa4e0926b561269bc2a27feeb07313b2c792158",
+  "lines": [
+   "---",
+   "date: \"2026-07-10\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: \"2026-07-10\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-13-45\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-13-45"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-13-45"
+  },
+  "values_json": "{\"date\":\"2026-13-45\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a7f8e523693c97d11e1491b0f5dd4a732a3f4730a38ce78816f46168dbffe8d1",
+  "lines": [
+   "---",
+   "date: 2026-13-45",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-13-45",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nwhen: 12:30:00\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "when: 12:30:00"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "when": "12:30:00"
+  },
+  "values_json": "{\"when\":\"12:30:00\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "ecdc9a257c56a85bc51e6e72c711f2f1844fe2bbcf9bcd2916b5552cd624463a",
+  "lines": [
+   "---",
+   "when: 12:30:00",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "when: 12:30:00",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10 12:30\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10 12:30"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10 12:30"
+  },
+  "values_json": "{\"date\":\"2026-07-10 12:30\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "995d45eaef69b81cf54a408c6a198523af96f4480027a10d1e6d5167f94b57ab",
+  "lines": [
+   "---",
+   "date: 2026-07-10 12:30",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10 12:30",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10T12:30:00.5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10T12:30:00.5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10T12:30:00.5"
+  },
+  "values_json": "{\"date\":\"2026-07-10T12:30:00.5\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e52a9493df012c1ef96b1039f8491c20c48be1544b337472f57e605d487fccac",
+  "lines": [
+   "---",
+   "date: 2026-07-10T12:30:00.5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10t12:30:00.5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10 12:30:00 +2\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10 12:30:00 +2"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10 12:30:00 +2"
+  },
+  "values_json": "{\"date\":\"2026-07-10 12:30:00 +2\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "324b5712f2f2f318debdb6138c41eb7af2713850d069f976478c1485f7af36af",
+  "lines": [
+   "---",
+   "date: 2026-07-10 12:30:00 +2",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10 12:30:00 +2",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ndate: 2026-07-10    12:30:00   -01:00\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "date: 2026-07-10    12:30:00   -01:00"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "date": "2026-07-10    12:30:00   -01:00"
+  },
+  "values_json": "{\"date\":\"2026-07-10    12:30:00   -01:00\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "2303e01608253ef5941f47987748b0d3285bbbfa5bafcb34cb0ca5ac1c7f8ac8",
+  "lines": [
+   "---",
+   "date: 2026-07-10    12:30:00   -01:00",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "date: 2026-07-10    12:30:00   -01:00",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 12\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 12"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 12
+  },
+  "values_json": "{\"count\":12}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b978eef386bf82c78b811dfd28e2cdd655801b88daf030d275b8223876d9d497",
+  "lines": [
+   "---",
+   "count: 12",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 12",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: -7\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: -7"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": -7
+  },
+  "values_json": "{\"count\":-7}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "19c692aa9e8aeea2a35e16717aba051f739d3796e4342ee34760eddd7ae20121",
+  "lines": [
+   "---",
+   "count: -7",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: -7",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: +7\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: +7"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 7
+  },
+  "values_json": "{\"count\":7}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "21deae04b84fa40abb8663f3b63f435bf9597f8744b9c33f617df91e8be3e937",
+  "lines": [
+   "---",
+   "count: +7",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: +7",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 0x1F\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 0x1F"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 31
+  },
+  "values_json": "{\"count\":31}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "19d94c34ffb04d0dbfc7273b0466d74d136ed039b8abffd7b48f913d75d67814",
+  "lines": [
+   "---",
+   "count: 0x1F",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 0x1f",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 0o17\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 0o17"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 15
+  },
+  "values_json": "{\"count\":15}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a42e216e55b7c2ece9c3b40f50a08874aa573fc545e218d164c74cf2bbc6e2b7",
+  "lines": [
+   "---",
+   "count: 0o17",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 0o17",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 017\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 017"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 15
+  },
+  "values_json": "{\"count\":15}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "1519015407df3586df9a16a33de94d9d4c94d9389ca9b4e507f55b76068b44ed",
+  "lines": [
+   "---",
+   "count: 017",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 017",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 0b101\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 0b101"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 5
+  },
+  "values_json": "{\"count\":5}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "546e4931e62b754332e309c77730cd6df7f76d01a66a171fda303e2b3000e350",
+  "lines": [
+   "---",
+   "count: 0b101",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 0b101",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 1_000\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 1_000"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 1000
+  },
+  "values_json": "{\"count\":1000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "62b4557e6bc40c7fde44e78690c50a3234fd7fb9843c137ab615960ae43c891c",
+  "lines": [
+   "---",
+   "count: 1_000",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 1_000",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 08\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 08"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 8
+  },
+  "values_json": "{\"count\":8}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "179c0db5eadf08f0b7ceb2716412f3fc88432440b2389702f9dd6f65b4da8a37",
+  "lines": [
+   "---",
+   "count: 08",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 08",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 0x_1\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 0x_1"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 1
+  },
+  "values_json": "{\"count\":1}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b23c35bcf3df3c46030906b0e5ca2d8aa6d353d78723da49db3bb689aefefc07",
+  "lines": [
+   "---",
+   "count: 0x_1",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 0x_1",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 18446744073709551615\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 18446744073709551615"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 18446744073709551615
+  },
+  "values_json": "{\"count\":18446744073709551615}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "62ddbb457711eb4c7eb2adb8e4a8ea7d4cd6c1f6c84b27e87b5bdc32b18bb705",
+  "lines": [
+   "---",
+   "count: 18446744073709551615",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 18446744073709551615",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 18446744073709551616\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 18446744073709551616"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 18446744073709552000
+  },
+  "values_json": "{\"count\":18446744073709552000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6fb24560ad68c89b653946c42f350f8fcf68d1ce83892f8882059bfee2ccf2d0",
+  "lines": [
+   "---",
+   "count: 18446744073709551616",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 18446744073709551616",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: -9223372036854775808\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: -9223372036854775808"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": -9223372036854775808
+  },
+  "values_json": "{\"count\":-9223372036854775808}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "be8b09e9bf3d8c5c0a4d05b433dce11a540f8faa5f1ee9c644d661651c01cb80",
+  "lines": [
+   "---",
+   "count: -9223372036854775808",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: -9223372036854775808",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: -9223372036854775809\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: -9223372036854775809"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": -9223372036854776000
+  },
+  "values_json": "{\"count\":-9223372036854776000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "04653f97176e6d618b5124db37a07cf9a0fe7b77730a2b5d230555e1ea1f74b2",
+  "lines": [
+   "---",
+   "count: -9223372036854775809",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: -9223372036854775809",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ncount: 9223372036854775808\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "count: 9223372036854775808"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "count": 9223372036854775808
+  },
+  "values_json": "{\"count\":9223372036854775808}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a8409220c7d3e1f946675705493d0ec21b14a4a8c669097b1a29eb4fea87f182",
+  "lines": [
+   "---",
+   "count: 9223372036854775808",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "count: 9223372036854775808",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1.5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1.5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1.5
+  },
+  "values_json": "{\"ratio\":1.5}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "ddc0d2a22a66f56c08ddfa6a459f37571c1824e4eb5696a48ff78eb721fbd88a",
+  "lines": [
+   "---",
+   "ratio: 1.5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1.5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1e3\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1e3"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1000
+  },
+  "values_json": "{\"ratio\":1000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "65a886f63bea096307e5f55c7ff71d08de922c6340ba7239a152ba28e6eb693b",
+  "lines": [
+   "---",
+   "ratio: 1e3",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1e3",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1.0\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1.0"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1
+  },
+  "values_json": "{\"ratio\":1}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6a536fdbb8ab17c4e9b067cea316f54a7885fdfe2894c8d36a5d972822c62ebb",
+  "lines": [
+   "---",
+   "ratio: 1.0",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1.0",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: .5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: .5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 0.5
+  },
+  "values_json": "{\"ratio\":0.5}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6769c15aa0eb27f098da3f12d7bd01cdf646197c66ec512bae94a776541c3b26",
+  "lines": [
+   "---",
+   "ratio: .5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: .5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 5.\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 5."
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 5
+  },
+  "values_json": "{\"ratio\":5}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "1e7697ebc342ead9a508fc1f5ca042eac0949e13b73092a79e2352e3816a8b3f",
+  "lines": [
+   "---",
+   "ratio: 5.",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 5.",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1e400\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1e400"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "1e400"
+  },
+  "values_json": "{\"ratio\":\"1e400\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "1f9c513ec2864c5b7805e9c36defa454fd4c19a76c1550769e7a4f7984e9f344",
+  "lines": [
+   "---",
+   "ratio: 1e400",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1e400",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: -1.5e-7\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: -1.5e-7"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": -1.5e-7
+  },
+  "values_json": "{\"ratio\":-1.5e-7}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0fb702bceb808506cadf755672982faf3b510159d4d32edee1d7261e58d498a3",
+  "lines": [
+   "---",
+   "ratio: -1.5e-7",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: -1.5e-7",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1E+21\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1E+21"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1e+21
+  },
+  "values_json": "{\"ratio\":1e+21}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "3256117908f7f79d58b5dd52a3761dfd3a8440ece8c3d8594ca3f1b828ab9d84",
+  "lines": [
+   "---",
+   "ratio: 1E+21",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1e+21",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 100000000000000000000.0\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 100000000000000000000.0"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 100000000000000000000
+  },
+  "values_json": "{\"ratio\":100000000000000000000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "41112b711716855b39ea5e862dba508e383bde2f64a2807cefb9b78b6e249b29",
+  "lines": [
+   "---",
+   "ratio: 100000000000000000000.0",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 100000000000000000000.0",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 0.000001\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 0.000001"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 0.000001
+  },
+  "values_json": "{\"ratio\":0.000001}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b5fbaef8d59b8f38929cb34d68d260f102ea3b983c55a5314cec6a5e00b19b3d",
+  "lines": [
+   "---",
+   "ratio: 0.000001",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 0.000001",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 0.0000001\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 0.0000001"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1e-7
+  },
+  "values_json": "{\"ratio\":1e-7}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "541f28e59fbc43c025417bc91cf6c895ed82d2285e45528c854dec7a18700f9d",
+  "lines": [
+   "---",
+   "ratio: 0.0000001",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 0.0000001",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1.7976931348623157e308\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1.7976931348623157e308"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1.7976931348623157e+308
+  },
+  "values_json": "{\"ratio\":1.7976931348623157e+308}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "dd342d8083870d239b04c08a65ef3264dc40847bab9f964556d2aaedbe1d738d",
+  "lines": [
+   "---",
+   "ratio: 1.7976931348623157e308",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1.7976931348623157e308",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: .inf\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: .inf"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "+Inf"
+  },
+  "values_json": "{\"ratio\":\"+Inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "409a36eb60ff9c9febfdebc16d29ba2de302b488f58d0c52f20d2ae716879f6a",
+  "lines": [
+   "---",
+   "ratio: .inf",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: .inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: -.Inf\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: -.Inf"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "-Inf"
+  },
+  "values_json": "{\"ratio\":\"-Inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "049fe522b1faaa9f06ba853f769f83d845edee77404f5fd401ad6cf28ce4c752",
+  "lines": [
+   "---",
+   "ratio: -.Inf",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: -.inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: +.INF\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: +.INF"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "+Inf"
+  },
+  "values_json": "{\"ratio\":\"+Inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "80112448193d0d1c37fba5685e05da66b312e3c04015995be6017bf65555774e",
+  "lines": [
+   "---",
+   "ratio: +.INF",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: +.inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: .nan\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: .nan"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "NaN"
+  },
+  "values_json": "{\"ratio\":\"NaN\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e3a40a3075faf0f1034fb86e2fa7b9187b8cf15b27be8a0c10e58f791b7ce964",
+  "lines": [
+   "---",
+   "ratio: .nan",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: .nan",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: .NaN\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: .NaN"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "NaN"
+  },
+  "values_json": "{\"ratio\":\"NaN\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "15f340b2625fa41bb9fdbd4567a0900dc49a3db384d0bea400d9a040d23a154f",
+  "lines": [
+   "---",
+   "ratio: .NaN",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: .nan",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 6.02e23\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 6.02e23"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 6.02e+23
+  },
+  "values_json": "{\"ratio\":6.02e+23}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a1e15d419fc64b5a7e3814eccbfccffd604aaf5993d74466c324628f0a84b7bb",
+  "lines": [
+   "---",
+   "ratio: 6.02e23",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 6.02e23",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1_000.5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1_000.5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1000.5
+  },
+  "values_json": "{\"ratio\":1000.5}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "d919e6081a604923bef900f7f336cc46aea6c944a1553bfb516ec26c03934c5e",
+  "lines": [
+   "---",
+   "ratio: 1_000.5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1_000.5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 0x1p4\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 0x1p4"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "0x1p4"
+  },
+  "values_json": "{\"ratio\":\"0x1p4\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "bcb3352d32d27be6c88381bac9acd82224d23d12dffbc52274770d2206f8dc70",
+  "lines": [
+   "---",
+   "ratio: 0x1p4",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 0x1p4",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 190:20:30\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 190:20:30"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "190:20:30"
+  },
+  "values_json": "{\"ratio\":\"190:20:30\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "cf0500264936b1311e786c9884eecd81622ee8a5f2877b7ff47cbfac75f47def",
+  "lines": [
+   "---",
+   "ratio: 190:20:30",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 190:20:30",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1:30.5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1:30.5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": "1:30.5"
+  },
+  "values_json": "{\"ratio\":\"1:30.5\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e4055bc54c5704fdbba29df0ca4321058d214263c953334cd94951ee89502d38",
+  "lines": [
+   "---",
+   "ratio: 1:30.5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1:30.5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: -0\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: -0"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 0
+  },
+  "values_json": "{\"ratio\":0}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "d6ee588630243214dc37300610ac0fee1d7645ddc7fe8fc4986322af9334d718",
+  "lines": [
+   "---",
+   "ratio: -0",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: -0",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: -0.0\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: -0.0"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": -0
+  },
+  "values_json": "{\"ratio\":-0}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "722ae105b879977228728d333af77719e5d44c25985fec3a0ff80cce912374e7",
+  "lines": [
+   "---",
+   "ratio: -0.0",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: -0.0",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 12e03\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 12e03"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 12000
+  },
+  "values_json": "{\"ratio\":12000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "da7eb00c0108323d09ae3b4932cff39243da7ca2e844287129d9d1941badd403",
+  "lines": [
+   "---",
+   "ratio: 12e03",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 12e03",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 3.\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 3."
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 3
+  },
+  "values_json": "{\"ratio\":3}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "cf7de52d3fdb0ba00bc8a43bdf7cd47846b933483988d5030392a0ede9306a24",
+  "lines": [
+   "---",
+   "ratio: 3.",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 3.",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 1e5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 1e5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 100000
+  },
+  "values_json": "{\"ratio\":100000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "52e1706355f911b2dd909f1e2c60fdd7477769bbb9454b03b51a9ef82335476c",
+  "lines": [
+   "---",
+   "ratio: 1e5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 1e5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nratio: 123456789012345678901234567890\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ratio: 123456789012345678901234567890"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ratio": 1.2345678901234568e+29
+  },
+  "values_json": "{\"ratio\":1.2345678901234568e+29}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "d24520773ea7bdf60ec96b3fba16fcabde62bcec262beead355f904f1325473f",
+  "lines": [
+   "---",
+   "ratio: 123456789012345678901234567890",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ratio: 123456789012345678901234567890",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: true\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: true"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": true
+  },
+  "values_json": "{\"flag\":true}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "ec006bb82e7cd96c8feab36e0f6aa40482dd38c552460ae6d9b4145513778424",
+  "lines": [
+   "---",
+   "flag: true",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: true",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: True\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: True"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": true
+  },
+  "values_json": "{\"flag\":true}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "12e650397473b9bd06d9e7166d17fa5b0ca9c81de976a9b1bec772fdcc9e2417",
+  "lines": [
+   "---",
+   "flag: True",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: true",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: TRUE\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: TRUE"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": true
+  },
+  "values_json": "{\"flag\":true}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "db9ba69012b43a97c1c36f4d609dfa41e6a271b7008af62b72f34800291cd81e",
+  "lines": [
+   "---",
+   "flag: TRUE",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: true",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: false\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: false"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": false
+  },
+  "values_json": "{\"flag\":false}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "5784015b69b27d36c37f838b9865c86f5d95c8cc5ac25375939aef0f725b6c72",
+  "lines": [
+   "---",
+   "flag: false",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: false",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: yes\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: yes"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": "yes"
+  },
+  "values_json": "{\"flag\":\"yes\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "786ee3987ea560afc454a99359a758942be23a554bd64096c4969d531e0f5c3d",
+  "lines": [
+   "---",
+   "flag: yes",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: yes",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: No\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: No"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": "No"
+  },
+  "values_json": "{\"flag\":\"No\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "15dd9e62b331caf3a058114004bf3851bbdac6e81ace187c59e9442ff57deee2",
+  "lines": [
+   "---",
+   "flag: No",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: no",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: on\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: on"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": "on"
+  },
+  "values_json": "{\"flag\":\"on\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e58454315c7b9a42549839d45b05a4d64bf8e4a9d2b7e03078022f6201a5caa5",
+  "lines": [
+   "---",
+   "flag: on",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: on",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: OFF\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: OFF"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": "OFF"
+  },
+  "values_json": "{\"flag\":\"OFF\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "71f7dd6177d00fdf7f144c733210a2955f47a639e16de056c8dde0948e6110aa",
+  "lines": [
+   "---",
+   "flag: OFF",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: off",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: y\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: y"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": "y"
+  },
+  "values_json": "{\"flag\":\"y\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "eadde6463efd5e41b73d04a4013331ae85086cde8ceecaacfe283ee67f1b0ef1",
+  "lines": [
+   "---",
+   "flag: y",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: y",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: n\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: n"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": "n"
+  },
+  "values_json": "{\"flag\":\"n\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "54adf976be79413eb0035a8eaced262f02f364d2b6dee0f7ba9ba0edfd929711",
+  "lines": [
+   "---",
+   "flag: n",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: n",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nflag: tRue\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "flag: tRue"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "flag": "tRue"
+  },
+  "values_json": "{\"flag\":\"tRue\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "d76fcf45870609041cb162dd43b3f7baaeefd30fe60cb254e0db8b7cd0d4b008",
+  "lines": [
+   "---",
+   "flag: tRue",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "flag: true",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty:\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty:"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": null
+  },
+  "values_json": "{\"empty\":null}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "d42755d679b9467003021352067c72db0b0b70f006706cc3e45389df610ad14a",
+  "lines": [
+   "---",
+   "empty:",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty:",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty: ~\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty: ~"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": null
+  },
+  "values_json": "{\"empty\":null}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "80818bebb3135f2b22b05a53cbecdb7e66bff41d910dfa1cbd8e5fb555139382",
+  "lines": [
+   "---",
+   "empty: ~",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty: ~",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty: null\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty: null"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": null
+  },
+  "values_json": "{\"empty\":null}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e477453fe750e0919b0e3506d42b87ba55e137f3d850ba3adb27ac05cd2e6455",
+  "lines": [
+   "---",
+   "empty: null",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty: null",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty: Null\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty: Null"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": null
+  },
+  "values_json": "{\"empty\":null}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "4025ae1971c3564d05cce2bb90b8e0beeec8f0858f831ab488c03c48ec5f845b",
+  "lines": [
+   "---",
+   "empty: Null",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty: null",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty: NULL\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty: NULL"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": null
+  },
+  "values_json": "{\"empty\":null}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "1312f6c94412729a6399e9e28b79013bd40936d09072828525a576ad2d98fbf0",
+  "lines": [
+   "---",
+   "empty: NULL",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty: null",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty: \"\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty: \"\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": ""
+  },
+  "values_json": "{\"empty\":\"\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "45ab2227c0b3ddcb32773610a5826bf97cf65810609385dde5bde8e618bafcaa",
+  "lines": [
+   "---",
+   "empty: \"\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty: \"\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty: ''\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty: ''"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": ""
+  },
+  "values_json": "{\"empty\":\"\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "40dd037f32d3039f203d93c73087699a6a8bd5e0dfb403a8364baf3d9f43e8a1",
+  "lines": [
+   "---",
+   "empty: ''",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty: ''",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nempty: nUll\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "empty: nUll"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "empty": "nUll"
+  },
+  "values_json": "{\"empty\":\"nUll\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "bc2f90ac1ed3514fc51fbb5a776390a5475e5e2ec450d0d5872e1819fd138ce8",
+  "lines": [
+   "---",
+   "empty: nUll",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "empty: null",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: plain words here\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: plain words here"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "plain words here"
+  },
+  "values_json": "{\"text\":\"plain words here\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "258c96763057b9bc348bc1d72a84d22832a43e001c562aeeebca77728eaf6358",
+  "lines": [
+   "---",
+   "text: plain words here",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: plain words here",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: 'single ''quoted'''\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: 'single ''quoted'''"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "single 'quoted'"
+  },
+  "values_json": "{\"text\":\"single 'quoted'\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "3d371f79033b7d6a90c9bfce0bfdab7fae4063fcf36a445b14105e59ab36906c",
+  "lines": [
+   "---",
+   "text: 'single ''quoted'''",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: 'single ''quoted'''",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: \"double \\\"quoted\\\" \\n \\t \\u00e9 \\x41\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: \"double \\\"quoted\\\" \\n \\t \\u00e9 \\x41\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "double \"quoted\" \n \t é A"
+  },
+  "values_json": "{\"text\":\"double \\\"quoted\\\" \\n \\t é A\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "20bc6bdc3b37d12dd8ca89175b8b63f4cfdb18140db17d4901a8ab6c007ec326",
+  "lines": [
+   "---",
+   "text: \"double \\\"quoted\\\" \\n \\t \\u00e9 \\x41\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: \"double \\\"quoted\\\" \\n \\t \\u00e9 \\x41\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: |\n  literal\n  block\n\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: |\n  literal\n  block\n"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "literal\nblock\n"
+  },
+  "values_json": "{\"text\":\"literal\\nblock\\n\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0657fcffd7ad4af3783db28735411a77b27a428fb7bd6bcaa013d52f6563e72d",
+  "lines": [
+   "---",
+   "text: |",
+   "  literal",
+   "  block",
+   "",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: |",
+   "  literal",
+   "  block",
+   "",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: \u003e\n  folded\n  block\n\n  second\n\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: \u003e\n  folded\n  block\n\n  second\n"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "folded block\nsecond\n"
+  },
+  "values_json": "{\"text\":\"folded block\\nsecond\\n\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "7ff7a9d0ee47d4624eb356db0766c924bbefa8e69e024b464673742d673aca1a",
+  "lines": [
+   "---",
+   "text: \u003e",
+   "  folded",
+   "  block",
+   "",
+   "  second",
+   "",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: \u003e",
+   "  folded",
+   "  block",
+   "",
+   "  second",
+   "",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: |-\n  stripped\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: |-\n  stripped"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "stripped"
+  },
+  "values_json": "{\"text\":\"stripped\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "9e4713480d277b89efd7389d3ee1eefad663c5928e9488be6e81e769a75a57c6",
+  "lines": [
+   "---",
+   "text: |-",
+   "  stripped",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: |-",
+   "  stripped",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: |+\n  kept\n\n\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: |+\n  kept\n\n"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "kept\n\n"
+  },
+  "values_json": "{\"text\":\"kept\\n\\n\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "961d52d27083aa08002b1afff59e25b1a240db26631397ec501205f1e46d32ca",
+  "lines": [
+   "---",
+   "text: |+",
+   "  kept",
+   "",
+   "",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: |+",
+   "  kept",
+   "",
+   "",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: \u003e-\n  a\n  b\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: \u003e-\n  a\n  b"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "a b"
+  },
+  "values_json": "{\"text\":\"a b\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "9f8c449ced3c33e5f438d72dabb693759d81456ef19a17a0350b70699d3aa75d",
+  "lines": [
+   "---",
+   "text: \u003e-",
+   "  a",
+   "  b",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: \u003e-",
+   "  a",
+   "  b",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: multi\n  line plain\n  scalar\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: multi\n  line plain\n  scalar"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "multi line plain scalar"
+  },
+  "values_json": "{\"text\":\"multi line plain scalar\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b184563550e1d8cb0f59c8739c537c99bc804cb266d2d31d6614ff39770e5a64",
+  "lines": [
+   "---",
+   "text: multi",
+   "  line plain",
+   "  scalar",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: multi",
+   "  line plain",
+   "  scalar",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntext: \"multi\n  line \\\n  double\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "text: \"multi\n  line \\\n  double\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "text": "multi line double"
+  },
+  "values_json": "{\"text\":\"multi line double\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "f8627ee37501018eb01ed3725637dd03d1c11b282db60d4352c8458efb8e32e4",
+  "lines": [
+   "---",
+   "text: \"multi",
+   "  line \\",
+   "  double\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "text: \"multi",
+   "  line \\",
+   "  double\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nnested:\n  inner:\n    deep: 1\n  list:\n    - a\n    - b: 2\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "nested:\n  inner:\n    deep: 1\n  list:\n    - a\n    - b: 2"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "nested": {
+    "inner": {
+     "deep": 1
+    },
+    "list": [
+     "a",
+     {
+      "b": 2
+     }
+    ]
+   }
+  },
+  "values_json": "{\"nested\":{\"inner\":{\"deep\":1},\"list\":[\"a\",{\"b\":2}]}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "5e2a70278fd639a18eccf7eb03e25749be55fc225105482440314624c33cff96",
+  "lines": [
+   "---",
+   "nested:",
+   "  inner:",
+   "    deep: 1",
+   "  list:",
+   "    - a",
+   "    - b: 2",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "nested:",
+   "  inner:",
+   "    deep: 1",
+   "  list:",
+   "    - a",
+   "    - b: 2",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nlist:\n- a\n- b\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "list:\n- a\n- b"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "list": [
+    "a",
+    "b"
+   ]
+  },
+  "values_json": "{\"list\":[\"a\",\"b\"]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "458c9064089bba05dc0edbdab00bc6496dbe13e591db783d07cc48c7702309f8",
+  "lines": [
+   "---",
+   "list:",
+   "- a",
+   "- b",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "list:",
+   "- a",
+   "- b",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nlist: []\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "list: []"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "list": []
+  },
+  "values_json": "{\"list\":[]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "d994fe6b13b9df3d70b1d10d52ad94956880d9ecab38881becf1c68128c5024e",
+  "lines": [
+   "---",
+   "list: []",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "list: []",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nmap: {}\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "map: {}"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "map": {}
+  },
+  "values_json": "{\"map\":{}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "219387e5446028b5b0e9e455db86dacc91dc0ca65df437b73b5ef1099194861e",
+  "lines": [
+   "---",
+   "map: {}",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "map: {}",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nmixed: [a, {b: c}, [d]]\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "mixed: [a, {b: c}, [d]]"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "mixed": [
+    "a",
+    {
+     "b": "c"
+    },
+    [
+     "d"
+    ]
+   ]
+  },
+  "values_json": "{\"mixed\":[\"a\",{\"b\":\"c\"},[\"d\"]]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "dc4676f8c3b0534167bdee51533202b83af95f90578cca8a3375c180afaa73f3",
+  "lines": [
+   "---",
+   "mixed: [a, {b: c}, [d]]",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "mixed: [a, {b: c}, [d]]",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n1: one\n2: two\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "1: one\n2: two"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "1": "one",
+   "2": "two"
+  },
+  "values_json": "{\"1\":\"one\",\"2\":\"two\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e4ab546e0fcf66786ab058e1b0308bbc152e221db897a0607c470f0841896328",
+  "lines": [
+   "---",
+   "1: one",
+   "2: two",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "1: one",
+   "2: two",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntrue: yes\nnull: nothing\n1.5: float\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "true: yes\nnull: nothing\n1.5: float"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "1.5": "float",
+   "true": "yes"
+  },
+  "values_json": "{\"1.5\":\"float\",\"true\":\"yes\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a49927ac4b9fbbc4dfa0e4d8550ea3c0044fdb5f8340786f66095f192db7ed1e",
+  "lines": [
+   "---",
+   "true: yes",
+   "null: nothing",
+   "1.5: float",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "true: yes",
+   "null: nothing",
+   "1.5: float",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n? [a, b]\n: complex\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "? [a, b]\n: complex"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b1cb3b65fe7a6622b40d4d81b57c76b9df70a3a66a566ff7f9b5436e8c518102",
+  "lines": [
+   "---",
+   "? [a, b]",
+   ": complex",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "? [a, b]",
+   ": complex",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n{a: b}: value\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "{a: b}: value"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "48898ee581b74a36ace60e1f302726847b3799e708792947d8ff69c613de7635",
+  "lines": [
+   "---",
+   "{a: b}: value",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "{a: b}: value",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n? |\n  block key\n: value\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "? |\n  block key\n: value"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "block key\n": "value"
+  },
+  "values_json": "{\"block key\\n\":\"value\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a525ecd988c02e08a3a30b454b575d76d2204e79ecdd141b52a83ac20060f1db",
+  "lines": [
+   "---",
+   "? |",
+   "  block key",
+   ": value",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "? |",
+   "  block key",
+   ": value",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n~: tilde\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "~: tilde"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "21edbe8290c5cd651c3f31ade0f43a3da9a9eedc9d742517d5a49d92340279d7",
+  "lines": [
+   "---",
+   "~: tilde",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "~: tilde",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na: 1\na: 2\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a: 1\na: 2"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6e8a3b9132f22dae7ce15c53dea582988e5629ac2702d86aa247a8ca6b4344bd",
+  "lines": [
+   "---",
+   "a: 1",
+   "a: 2",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a: 1",
+   "a: 2",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na: \u0026x 1\nb: *x\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a: \u0026x 1\nb: *x"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "a": 1,
+   "b": 1
+  },
+  "values_json": "{\"a\":1,\"b\":1}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "dae226a1d0892f6f018fc8193d2c600041876c10f091eec0910d8fb714cae9a7",
+  "lines": [
+   "---",
+   "a: \u0026x 1",
+   "b: *x",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a: \u0026x 1",
+   "b: *x",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nbase: \u0026base\n  x: 1\n  y: 2\nderived:\n  \u003c\u003c: *base\n  y: 3\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "base: \u0026base\n  x: 1\n  y: 2\nderived:\n  \u003c\u003c: *base\n  y: 3"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "base": {
+    "x": 1,
+    "y": 2
+   },
+   "derived": {
+    "x": 1,
+    "y": 3
+   }
+  },
+  "values_json": "{\"base\":{\"x\":1,\"y\":2},\"derived\":{\"x\":1,\"y\":3}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "c0b719eff6091294251225e6a00db6ed3d05e4a854f98664a7b7730bd94b89ce",
+  "lines": [
+   "---",
+   "base: \u0026base",
+   "  x: 1",
+   "  y: 2",
+   "derived:",
+   "  \u003c\u003c: *base",
+   "  y: 3",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "base: \u0026base",
+   "  x: 1",
+   "  y: 2",
+   "derived:",
+   "  \u003c\u003c: *base",
+   "  y: 3",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na: \u0026x [1, 2]\nb: *x\nc: *x\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a: \u0026x [1, 2]\nb: *x\nc: *x"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "a": [
+    1,
+    2
+   ],
+   "b": [
+    1,
+    2
+   ],
+   "c": [
+    1,
+    2
+   ]
+  },
+  "values_json": "{\"a\":[1,2],\"b\":[1,2],\"c\":[1,2]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "fdcf5e5a8b4fe5f070ed999b92a402e2254d7cfc46f7546a7f7e5b19556c5922",
+  "lines": [
+   "---",
+   "a: \u0026x [1, 2]",
+   "b: *x",
+   "c: *x",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a: \u0026x [1, 2]",
+   "b: *x",
+   "c: *x",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nb: *missing\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "b: *missing"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "73a76059d3bd738d7289761e44c1568469302d07da390ec7f61f34028bab641d",
+  "lines": [
+   "---",
+   "b: *missing",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "b: *missing",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nm: {\u003c\u003c: {a: 1}, b: 2}\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "m: {\u003c\u003c: {a: 1}, b: 2}"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "m": {
+    "a": 1,
+    "b": 2
+   }
+  },
+  "values_json": "{\"m\":{\"a\":1,\"b\":2}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "074fa0caaad8cb12dbcf098ea596012ff01f97cb9ffd26607da5f7283cd61859",
+  "lines": [
+   "---",
+   "m: {\u003c\u003c: {a: 1}, b: 2}",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "m: {\u003c\u003c: {a: 1}, b: 2}",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nm:\n  \u003c\u003c: [{a: 1}, {a: 2, b: 3}]\n  c: 4\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "m:\n  \u003c\u003c: [{a: 1}, {a: 2, b: 3}]\n  c: 4"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "m": {
+    "a": 1,
+    "b": 3,
+    "c": 4
+   }
+  },
+  "values_json": "{\"m\":{\"a\":1,\"b\":3,\"c\":4}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "da176fbea2ff623c9d6420c263934cf2de0d964b879de20c3e6b859301c0267a",
+  "lines": [
+   "---",
+   "m:",
+   "  \u003c\u003c: [{a: 1}, {a: 2, b: 3}]",
+   "  c: 4",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "m:",
+   "  \u003c\u003c: [{a: 1}, {a: 2, b: 3}]",
+   "  c: 4",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n\u003c\u003c: {merged: top}\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "\u003c\u003c: {merged: top}"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "merged": "top"
+  },
+  "values_json": "{\"merged\":\"top\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0ce35402e69f7074bad9ff0e0a7ad5184fe24c9323e03c701a9593522dc5c16f",
+  "lines": [
+   "---",
+   "\u003c\u003c: {merged: top}",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "\u003c\u003c: {merged: top}",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ns: !!str 123\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "s: !!str 123"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "s": "123"
+  },
+  "values_json": "{\"s\":\"123\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "7eb74decc928f12cb10575c0f812edf5fa7735a37dc20ad742fade9f64333c54",
+  "lines": [
+   "---",
+   "s: !!str 123",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "s: !!str 123",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ni: !!int \"42\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "i: !!int \"42\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "i": 42
+  },
+  "values_json": "{\"i\":42}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "90e8ffbefbd6db5fc60a8d6df0f501ba83a8ed062ba4fdd64bb1e675fdafb890",
+  "lines": [
+   "---",
+   "i: !!int \"42\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "i: !!int \"42\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nf: !!float 1\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "f: !!float 1"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "f": 1
+  },
+  "values_json": "{\"f\":1}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "1366bfc07ba853b188c21f12ab1147002f73e35bef86c5df290ff2e0f9257387",
+  "lines": [
+   "---",
+   "f: !!float 1",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "f: !!float 1",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nb: !!binary aGVsbG8=\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "b: !!binary aGVsbG8="
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "b": "hello"
+  },
+  "values_json": "{\"b\":\"hello\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "91ff027336efb6239959d6414e8eb18589c68b3847e131b2a3d3d4a2e9b2b0ef",
+  "lines": [
+   "---",
+   "b: !!binary aGVsbG8=",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "b: !!binary agvsbg8=",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nt: !!timestamp 2026-07-10\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "t: !!timestamp 2026-07-10"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "t": "2026-07-10T00:00:00Z"
+  },
+  "values_json": "{\"t\":\"2026-07-10T00:00:00Z\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "60c6951daf28cdc6f57432e0576b982c7eb0aa1632398368325444c162c103d3",
+  "lines": [
+   "---",
+   "t: !!timestamp 2026-07-10",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "t: !!timestamp 2026-07-10",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nn: !!null x\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "n: !!null x"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "f66beb871359c92044831c1154dff3437f0870f5fe3a03cf20bcb46c5a795607",
+  "lines": [
+   "---",
+   "n: !!null x",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "n: !!null x",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nx: !custom value\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "x: !custom value"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "x": "value"
+  },
+  "values_json": "{\"x\":\"value\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "2fc660f794809e92ec633b0d160e683651438e4617690188ca05d1547969f446",
+  "lines": [
+   "---",
+   "x: !custom value",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "x: !custom value",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nb: !!bool yes\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "b: !!bool yes"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "24879968a024172db8eda043ed2bf174267008fbd8bd370572b27cf6b27d3820",
+  "lines": [
+   "---",
+   "b: !!bool yes",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "b: !!bool yes",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ni: !!int 0x10\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "i: !!int 0x10"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "i": 16
+  },
+  "values_json": "{\"i\":16}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e1d9f2caa247e6d6815d0380cf73da6d58a0b5ac0dd30d38459814c7a0bf8ffa",
+  "lines": [
+   "---",
+   "i: !!int 0x10",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "i: !!int 0x10",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ns: !!str\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "s: !!str"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "s": ""
+  },
+  "values_json": "{\"s\":\"\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "26cbc781c2b029a491ed4247b620175a7d8cf2ab397a3bc049934fdb137f5032",
+  "lines": [
+   "---",
+   "s: !!str",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "s: !!str",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nb: !!binary \"/w==\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "b: !!binary \"/w==\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "b": "�"
+  },
+  "values_json": "{\"b\":\"�\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "823a6132ee2b4b0eb4cc69f8d3953d8864f2b9280b6023c1be481a008a296dff",
+  "lines": [
+   "---",
+   "b: !!binary \"/w==\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "b: !!binary \"/w==\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nf: !!float .inf\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "f: !!float .inf"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "f": "+Inf"
+  },
+  "values_json": "{\"f\":\"+Inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "5dfda87baff497a472815692cbbbba0af6126a9b9a9a4591d19f2c6eb9749cdc",
+  "lines": [
+   "---",
+   "f: !!float .inf",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "f: !!float .inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ni: !!int 1.5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "i: !!int 1.5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "bb1fc3dd120aec7d7ada3ca8c6060d06da393a96f643efc093e815aea306ab58",
+  "lines": [
+   "---",
+   "i: !!int 1.5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "i: !!int 1.5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nm: !!map {a: 1}\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "m: !!map {a: 1}"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "m": {
+    "a": 1
+   }
+  },
+  "values_json": "{\"m\":{\"a\":1}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "430d1d463f6c1e8b68f6ee5eb2f0e3da6f4ba2f9e0e3224ce9b1d1dffd3ef699",
+  "lines": [
+   "---",
+   "m: !!map {a: 1}",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "m: !!map {a: 1}",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nq: !!seq [a]\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "q: !!seq [a]"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "q": [
+    "a"
+   ]
+  },
+  "values_json": "{\"q\":[\"a\"]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "af8b1d2214e3fa6164a5eca8fdbae3c74d7ccfed092a6194353b944dbb34a348",
+  "lines": [
+   "---",
+   "q: !!seq [a]",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "q: !!seq [a]",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ns: !!set {a, b}\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "s: !!set {a, b}"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "s": {
+    "a": null,
+    "b": null
+   }
+  },
+  "values_json": "{\"s\":{\"a\":null,\"b\":null}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "dfc49b83e5e0300fab278caed924b8e646983e79ca365da8744f165f64a7cfed",
+  "lines": [
+   "---",
+   "s: !!set {a, b}",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "s: !!set {a, b}",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nhtml: \u003cb\u003ebold\u003c/b\u003e \u0026 more\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "html: \u003cb\u003ebold\u003c/b\u003e \u0026 more"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "html": "\u003cb\u003ebold\u003c/b\u003e \u0026 more"
+  },
+  "values_json": "{\"html\":\"\\u003cb\\u003ebold\\u003c/b\\u003e \\u0026 more\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "16d6561b549408a5af2e15e9caac5cca16e281de83889b9e67087b954ece4b67",
+  "lines": [
+   "---",
+   "html: \u003cb\u003ebold\u003c/b\u003e \u0026 more",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "html: \u003cb\u003ebold\u003c/b\u003e \u0026 more",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nsep: \"line\u2028sep\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "sep: \"line\u2028sep\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "sep": "line\u2028sep"
+  },
+  "values_json": "{\"sep\":\"line\\u2028sep\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "55159783f636d68fce4dc4626e91090094d9a91c624c7bf68cad59dfa2c72eaa",
+  "lines": [
+   "---",
+   "sep: \"line\u2028sep\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "sep: \"line\u2028sep\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nuni: ñandú 🎉\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "uni: ñandú 🎉"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "uni": "ñandú 🎉"
+  },
+  "values_json": "{\"uni\":\"ñandú 🎉\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "1df7afce9d7ba63d75f01f0a82b87b8b142bb2b62f15e586ddfcb461438df733",
+  "lines": [
+   "---",
+   "uni: ñandú 🎉",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "uni: nandu 🎉",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nurl: https://example.com/a?b=c#d\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "url: https://example.com/a?b=c#d"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "url": "https://example.com/a?b=c#d"
+  },
+  "values_json": "{\"url\":\"https://example.com/a?b=c#d\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "d99b852aef9c72f5ff8dc0ed1c19cdb01395f229e92e7d67c7ad7f1910daefa4",
+  "lines": [
+   "---",
+   "url: https://example.com/a?b=c#d",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "url: https://example.com/a?b=c#d",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntime: 12:30\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "time: 12:30"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "time": "12:30"
+  },
+  "values_json": "{\"time\":\"12:30\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e91f197b04079e4691599abb4cd3cc644043d188e5ac34c15fb5ecad83e8ee7c",
+  "lines": [
+   "---",
+   "time: 12:30",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "time: 12:30",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nver: 1.2.3\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "ver: 1.2.3"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "ver": "1.2.3"
+  },
+  "values_json": "{\"ver\":\"1.2.3\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "50e83adfdf860ff47a3bca308d189485cb05c1b4881cb470f1c80911a708a3a2",
+  "lines": [
+   "---",
+   "ver: 1.2.3",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "ver: 1.2.3",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\npath: C:\\notes\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "path: C:\\notes"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "path": "C:\\notes"
+  },
+  "values_json": "{\"path\":\"C:\\\\notes\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "43fb4fd04c4e9a4dc72c92832e07ce4eed74e4f702af3ff8e155e51423ad266e",
+  "lines": [
+   "---",
+   "path: C:\\notes",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "path: c:\\notes",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n- just\n- a list\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "- just\n- a list"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "11df858882cb9ee41286703bdf2660d424772b4dc690b9519e3716d310f44f6f",
+  "lines": [
+   "---",
+   "- just",
+   "- a list",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "- just",
+   "- a list",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nplain scalar only\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "plain scalar only"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "18971543f3dc35dba71735d9af16310adf2a8b3f03855596ba2ac939e9d25876",
+  "lines": [
+   "---",
+   "plain scalar only",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "plain scalar only",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n42\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "42"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "2aa50f1ccd722695e72f3c44a00912490698e8246b8cc75cf4be61f87ff0aecc",
+  "lines": [
+   "---",
+   "42",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "42",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n\n---\nBody text #body-tag\n"
+  },
+  "front": {},
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b31f8d843212b255b0f5319bbc45a766d4f0becfc48c256f7eb293e4fa6d5eb6",
+  "lines": [
+   "---",
+   "",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n   \n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "   "
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "7cd01c31a10c0042d50a9686f75e894415cebd9b37e4c2c672d6fff4f3d9c68d",
+  "lines": [
+   "---",
+   "   ",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "   ",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n# only a comment\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "# only a comment"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0fdea391d54ff4a268473790af6c28027c9d46d9d7b6d58062d08f09a4013e46",
+  "lines": [
+   "---",
+   "# only a comment",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "# only a comment",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: value # comment\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: value # comment"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "key": "value"
+  },
+  "values_json": "{\"key\":\"value\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "5f5501f2eae8eeee8aa0086779b9f24410a29b27733c20a9b2c094e5f44910ff",
+  "lines": [
+   "---",
+   "key: value # comment",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: value # comment",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: [unclosed\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: [unclosed"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "883f04290b6989cec7eb4b3e95e858fe95ae103afa0781534675cdceaa4541c4",
+  "lines": [
+   "---",
+   "key: [unclosed",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: [unclosed",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: \"unclosed\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: \"unclosed"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "69b6b1b5edf406084de82d468886c00c78564f5d7c5282a782cfb50f448709f3",
+  "lines": [
+   "---",
+   "key: \"unclosed",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: \"unclosed",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n\tkey: tab indented\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "\tkey: tab indented"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "1f0659a2b99a642d65ebe2304cabd13cddaa395c4508b51f5b98ec4cf95823a7",
+  "lines": [
+   "---",
+   "\tkey: tab indented",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "\tkey: tab indented",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: value\n\tbad: tab\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: value\n\tbad: tab"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "5c167376562d9753f5e0e77ad12908da0b3fbba7695e2d549c3cc43417d9ffcc",
+  "lines": [
+   "---",
+   "key: value",
+   "\tbad: tab",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: value",
+   "\tbad: tab",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na: b: c\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a: b: c"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "38541f5e71b01d3d7ef8a627f127f3b409e4f6c4c35f3c5349e35a34ba0f4d89",
+  "lines": [
+   "---",
+   "a: b: c",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a: b: c",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na:\n  - b\n c: d\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a:\n  - b\n c: d"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "7f846ad63ace9599b57c58e843fa7cc9559ae5654f1c6e7c6b34e5f92ed2c583",
+  "lines": [
+   "---",
+   "a:",
+   "  - b",
+   " c: d",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a:",
+   "  - b",
+   " c: d",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n: no key\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": ": no key"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b8da1d2019787a6cc03c3e26b0f164842885f654e71ac58511e1793294affc27",
+  "lines": [
+   "---",
+   ": no key",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   ": no key",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey:value\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key:value"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "fd73ddef104c46d71c6e604847051dd3c517edfefc3c9ba0c34178a4dd018870",
+  "lines": [
+   "---",
+   "key:value",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key:value",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: 'it''s'\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: 'it''s'"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "key": "it's"
+  },
+  "values_json": "{\"key\":\"it's\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "08cbcb0ffe95853a02294bd565be58ead684a5ffd27a07f5e6c483df33e499f3",
+  "lines": [
+   "---",
+   "key: 'it''s'",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: 'it''s'",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: @reserved\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: @reserved"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "2a50c2512f50b633e1e619150a4e5a8540f74f503d545e41d27cf97549c6eed9",
+  "lines": [
+   "---",
+   "key: @reserved",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: @reserved",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: `backtick`\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: `backtick`"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a56a5f393a1953da278a9e88213fcc2265e9454515bd6575ed85f6befb7e8605",
+  "lines": [
+   "---",
+   "key: `backtick`",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: `backtick`",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: %percent\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: %percent"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "c3319d5253434a7d31553fc6d92704b1b95241555fa8fde9a44a29e0c5d4e147",
+  "lines": [
+   "---",
+   "key: %percent",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: %percent",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: [a, b,]\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: [a, b,]"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "key": [
+    "a",
+    "b"
+   ]
+  },
+  "values_json": "{\"key\":[\"a\",\"b\"]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "674a5138b5e226a8f3747f58e3dc065f3b63f1ef0c879a36e245bcf2a467865c",
+  "lines": [
+   "---",
+   "key: [a, b,]",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: [a, b,]",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: {a: 1,}\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: {a: 1,}"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "key": {
+    "a": 1
+   }
+  },
+  "values_json": "{\"key\":{\"a\":1}}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "dcbd81b8633962f61e3808c46793220f70f46bb9149996c4aec4991fa0e03f86",
+  "lines": [
+   "---",
+   "key: {a: 1,}",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: {a: 1,}",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: !!str\n\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: !!str\n"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "key": ""
+  },
+  "values_json": "{\"key\":\"\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "8752f41494d28ee0a840d6da2015249ff713614a8376d6c14868d7dfb580c4a7",
+  "lines": [
+   "---",
+   "key: !!str",
+   "",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: !!str",
+   "",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nkey: |\n\ttab block\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "key: |\n\ttab block"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "ac213ecb4464a93842302025a89ffa1f95995fe686413c4f086307f9cfb682ae",
+  "lines": [
+   "---",
+   "key: |",
+   "\ttab block",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "key: |",
+   "\ttab block",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n---\ninner: doc\n---\nBody text #body-tag\n"
+  },
+  "front": {},
+  "body": {
+   "text": "inner: doc\n---\nBody text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "inner: doc\n---\nBody text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "333b7eb173675f71d5a6bebe75514123cac30a9cd1cb56e5b664cca36ef4fccd",
+  "lines": [
+   "---",
+   "---",
+   "inner: doc",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "---",
+   "inner: doc",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na: 1\n---\nb: 2\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a: 1"
+  },
+  "body": {
+   "text": "b: 2\n---\nBody text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "a": 1
+  },
+  "values_json": "{\"a\":1}",
+  "parsed_body": {
+   "text": "b: 2\n---\nBody text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "06c7fd407d2abf52e2dacd47666575c3313a1a54482e4fdd7b8e8bcdd30e000f",
+  "lines": [
+   "---",
+   "a: 1",
+   "---",
+   "b: 2",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a: 1",
+   "---",
+   "b: 2",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na: 1\n...\nb: 2\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a: 1"
+  },
+  "body": {
+   "text": "b: 2\n---\nBody text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "a": 1
+  },
+  "values_json": "{\"a\":1}",
+  "parsed_body": {
+   "text": "b: 2\n---\nBody text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b520c17c8edfca4c7705d9e2ae95c1ae373b392afe8dd8451038d86a0612206e",
+  "lines": [
+   "---",
+   "a: 1",
+   "...",
+   "b: 2",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a: 1",
+   "...",
+   "b: 2",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n%YAML 1.1\n---\na: 1\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "%YAML 1.1"
+  },
+  "body": {
+   "text": "a: 1\n---\nBody text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "a: 1\n---\nBody text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "fb11988186c81f850fef6c9b2ea000573e76e6d42de6875a10eb264de04fe488",
+  "lines": [
+   "---",
+   "%YAML 1.1",
+   "---",
+   "a: 1",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "%yaml 1.1",
+   "---",
+   "a: 1",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nlong: word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word \n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "long: word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "long": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word"
+  },
+  "values_json": "{\"long\":\"word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "947924a107d61306ce77ac55052f559b4f366120462fd66336a0300a8a3e7d03",
+  "lines": [
+   "---",
+   "long: word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "long: word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\na: 1\r\nb: two\r\nc:\r\n  - x\r\n  - y\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "a: 1\r\nb: two\r\nc:\r\n  - x\r\n  - y"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "a": 1,
+   "b": "two",
+   "c": [
+    "x",
+    "y"
+   ]
+  },
+  "values_json": "{\"a\":1,\"b\":\"two\",\"c\":[\"x\",\"y\"]}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "c8abe04f1da4458d5f72b67f4b6d52a472a5381aff54f67519d7a7a796e0ec87",
+  "lines": [
+   "---",
+   "a: 1",
+   "b: two",
+   "c:",
+   "  - x",
+   "  - y",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "a: 1",
+   "b: two",
+   "c:",
+   "  - x",
+   "  - y",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: \"\\ud83c\\udf89\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: \"\\ud83c\\udf89\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "fd4229a954c32b3cd12250b48d4dfe3cf0ff78482ced3433fee835df5dd21f30",
+  "lines": [
+   "---",
+   "k: \"\\ud83c\\udf89\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: \"\\ud83c\\udf89\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: \"\\U0001F389\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: \"\\U0001F389\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "🎉"
+  },
+  "values_json": "{\"k\":\"🎉\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b5b2f89d51ee50937bb2fc149c00c47b51b1e14fa17f10374980dbf7feaf6f2a",
+  "lines": [
+   "---",
+   "k: \"\\U0001F389\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: \"\\u0001f389\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: \"\\q\"\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: \"\\q\""
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "9633a1aaff1bb6999a77fdb730f099767faabe149516560958a3b9fd10948c3c",
+  "lines": [
+   "---",
+   "k: \"\\q\"",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: \"\\q\"",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0o8\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0o8"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "0o8"
+  },
+  "values_json": "{\"k\":\"0o8\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6e27e7c24d5557679eaa0b83edcf31023fe82bf33f79fe0113fbf7a930577eb7",
+  "lines": [
+   "---",
+   "k: 0o8",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0o8",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0b2\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0b2"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "0b2"
+  },
+  "values_json": "{\"k\":\"0b2\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0a3bfaebbed727088bc6906b309a1d853123a479faec8a10504f49640ff95b1f",
+  "lines": [
+   "---",
+   "k: 0b2",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0b2",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0xZ\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0xZ"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "0xZ"
+  },
+  "values_json": "{\"k\":\"0xZ\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "8129425964a94b17051eadafc4b87fd61c40743e2470b844fd2b4fe301f9afaf",
+  "lines": [
+   "---",
+   "k: 0xZ",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0xz",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 1__0\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 1__0"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 10
+  },
+  "values_json": "{\"k\":10}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "fff46de15785ff3904a9853c1f232b63cb55def46b6f1a395aa575df6cb295d7",
+  "lines": [
+   "---",
+   "k: 1__0",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 1__0",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: _1\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: _1"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "_1"
+  },
+  "values_json": "{\"k\":\"_1\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6b482c7dca8c460457493bba57378ff314b34639506a6744605af1dac59f2f4c",
+  "lines": [
+   "---",
+   "k: _1",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: _1",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 1_\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 1_"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 1
+  },
+  "values_json": "{\"k\":1}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "107c021b0777b56d3cb8483e83baac82297816d4202b2996ebada06d61d1c834",
+  "lines": [
+   "---",
+   "k: 1_",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 1_",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: +.5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: +.5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 0.5
+  },
+  "values_json": "{\"k\":0.5}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e8efbba905ede79eb885d76d1369c4ccb96afe189646dca6bd657fce64b53f6c",
+  "lines": [
+   "---",
+   "k: +.5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: +.5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: -.5e3\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: -.5e3"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": -500
+  },
+  "values_json": "{\"k\":-500}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "86817d13c8ff7cbf491537f87c7aedc7c31c78ef5fe51d97f84db195fdfe8ae3",
+  "lines": [
+   "---",
+   "k: -.5e3",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: -.5e3",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 1e\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 1e"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "1e"
+  },
+  "values_json": "{\"k\":\"1e\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "dd983b3d0c6126bc06fc2036e85148cd97067dde5a210f06643cd2072bc038cb",
+  "lines": [
+   "---",
+   "k: 1e",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 1e",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: e5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: e5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "e5"
+  },
+  "values_json": "{\"k\":\"e5\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "3ea97217b94b568d86acd88adca16c3444e5d674761a4d57ec4ddd33aaf80cb2",
+  "lines": [
+   "---",
+   "k: e5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: e5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0.\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0."
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 0
+  },
+  "values_json": "{\"k\":0}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "e4e1bbc897a9b700c8e1c7547f07e241466f83c90009481122cd62d96919c26e",
+  "lines": [
+   "---",
+   "k: 0.",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0.",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: .\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: ."
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "."
+  },
+  "values_json": "{\"k\":\".\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "f7c459adce7ac76ef0ff088559a49ea2f28439457560db4a4795cb2dafa22e52",
+  "lines": [
+   "---",
+   "k: .",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: .",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: -\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: -"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "c433e9f62fbf6fd39f7c573440f292ba3e96a03df134926a7ea0b822a9a47ae4",
+  "lines": [
+   "---",
+   "k: -",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: -",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: +\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: +"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "+"
+  },
+  "values_json": "{\"k\":\"+\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "0bd5ef31d5c7c977c14d44b8663ef18e075df7843fcd09c36b7061bc2a666b74",
+  "lines": [
+   "---",
+   "k: +",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: +",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 00\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 00"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 0
+  },
+  "values_json": "{\"k\":0}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b47941c0f762de54e2c41ac88b66957aee4f7bf2a64f21b9e66841eadb6ab307",
+  "lines": [
+   "---",
+   "k: 00",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 00",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 0
+  },
+  "values_json": "{\"k\":0}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "7c5ef467f55dd0ccf5c865b10985d74ceda96a42ba7d04f163396394ca31e3af",
+  "lines": [
+   "---",
+   "k: 0",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: -0x1A\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: -0x1A"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": -26
+  },
+  "values_json": "{\"k\":-26}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b12c2d33d7609a4ea38278fcc16fcdfe6336d7e71d80ce57aca1252efb2232c5",
+  "lines": [
+   "---",
+   "k: -0x1A",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: -0x1a",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: +0b11\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: +0b11"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 3
+  },
+  "values_json": "{\"k\":3}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "ddcd3aaca90f0e3573c36017daf50f96f692d8a0d168655cf6ef1218a0c8835b",
+  "lines": [
+   "---",
+   "k: +0b11",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: +0b11",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0o_7\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0o_7"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 7
+  },
+  "values_json": "{\"k\":7}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "ee5734e0ac3ba164aa14e6442d4cd69b8e503c2507db2c1eb9c1e660d84ef770",
+  "lines": [
+   "---",
+   "k: 0o_7",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0o_7",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 1.e5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 1.e5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": 100000
+  },
+  "values_json": "{\"k\":100000}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "7121ad7b9d6a535835a67973c123f0b300cbafa48c30cbc279ef26cc92b30689",
+  "lines": [
+   "---",
+   "k: 1.e5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 1.e5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: .e5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: .e5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": ".e5"
+  },
+  "values_json": "{\"k\":\".e5\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "56c7d0d170ce684e8861f53247f17996b23ce6e5d872724b65deda293be3bb35",
+  "lines": [
+   "---",
+   "k: .e5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: .e5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 1.5e\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 1.5e"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "1.5e"
+  },
+  "values_json": "{\"k\":\"1.5e\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "56d227e204c1a2d425a61f2576fad1127bbb0fdef334d4c8d6cfdf286997e451",
+  "lines": [
+   "---",
+   "k: 1.5e",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 1.5e",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0x\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0x"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "0x"
+  },
+  "values_json": "{\"k\":\"0x\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "902f8fbd7441a0cba856f6c502e6724a9500858c63cea5882834ad8f2570ec99",
+  "lines": [
+   "---",
+   "k: 0x",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0x",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0b\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0b"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "0b"
+  },
+  "values_json": "{\"k\":\"0b\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6ec54a52c09a1390fb9fa159ba204a77a5f989990f9989ec8cc66d3599884b30",
+  "lines": [
+   "---",
+   "k: 0b",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0b",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 0o\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 0o"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "0o"
+  },
+  "values_json": "{\"k\":\"0o\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "48ce985c6d40ecc06aa02287916f05497c2f5d1165f4a6b4197cd839ff12ad9f",
+  "lines": [
+   "---",
+   "k: 0o",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 0o",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: 1,000\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: 1,000"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "1,000"
+  },
+  "values_json": "{\"k\":\"1,000\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "82f41f0bcd553caf7a16365de0ae8649f078474137df3350cb078ba8954e60bc",
+  "lines": [
+   "---",
+   "k: 1,000",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: 1,000",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: Infinity\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: Infinity"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "Infinity"
+  },
+  "values_json": "{\"k\":\"Infinity\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "8c23160bd53f9b09c966315b18e5072090bffd56131c065fefbee9889de58822",
+  "lines": [
+   "---",
+   "k: Infinity",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: infinity",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: NaN\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: NaN"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "NaN"
+  },
+  "values_json": "{\"k\":\"NaN\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "8af14f9201b6aefc742f8dd02d70c579dc25f484292ddb18b60a6ebf5b4c8b0a",
+  "lines": [
+   "---",
+   "k: NaN",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: nan",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: nan\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: nan"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "nan"
+  },
+  "values_json": "{\"k\":\"nan\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "020c7347c58ffaabdc69b9f530e97b6cf37fd7a996a5cdca79c6e689a510a554",
+  "lines": [
+   "---",
+   "k: nan",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: nan",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: inf\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: inf"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "inf"
+  },
+  "values_json": "{\"k\":\"inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "b677916cb99e7c257dcdc250ba49fc3c0db0e21ca1fa496c71707b65a16b53d5",
+  "lines": [
+   "---",
+   "k: inf",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: .Inf\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: .Inf"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "+Inf"
+  },
+  "values_json": "{\"k\":\"+Inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "a7bac767b392bec9f52265d8cd42886c62817a7358d7e5735e303df9610b770a",
+  "lines": [
+   "---",
+   "k: .Inf",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: .inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: .INF\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: .INF"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "+Inf"
+  },
+  "values_json": "{\"k\":\"+Inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "97a01b27a1d4432a3cee57b0cd24d31c16fd11e90b93f316ea45d931ec6bc6a5",
+  "lines": [
+   "---",
+   "k: .INF",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: .inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: .iNf\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: .iNf"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": ".iNf"
+  },
+  "values_json": "{\"k\":\".iNf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "da72cef75cda7d766631ad3c1013dd9cd0d59a35450a20c04b838f4e871cfd74",
+  "lines": [
+   "---",
+   "k: .iNf",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: .inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: -.inf\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: -.inf"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "-Inf"
+  },
+  "values_json": "{\"k\":\"-Inf\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "c9b193f3f343fd4bedf68298d316a3de2f2b21b6595b96c1b2a210233af388d1",
+  "lines": [
+   "---",
+   "k: -.inf",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: -.inf",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nk: .NAN\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "k: .NAN"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "k": "NaN"
+  },
+  "values_json": "{\"k\":\"NaN\"}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "41a2cc017aa5d44d7bd9007f62537cd9eb7a830ae6af4468cd9c587a06e5f6fc",
+  "lines": [
+   "---",
+   "k: .NAN",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "k: .nan",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\naliases: [A, B]\ncssclasses: []\npublish: false\ncreated: 2026-07-01\nrating: 4.5\n---\nBody text #body-tag\n"
+  },
+  "front": {
+   "text": "aliases: [A, B]\ncssclasses: []\npublish: false\ncreated: 2026-07-01\nrating: 4.5"
+  },
+  "body": {
+   "text": "Body text #body-tag\n"
+  },
+  "has_front": true,
+  "values": {
+   "aliases": [
+    "A",
+    "B"
+   ],
+   "created": "2026-07-01T00:00:00Z",
+   "cssclasses": [],
+   "publish": false,
+   "rating": 4.5
+  },
+  "values_json": "{\"aliases\":[\"A\",\"B\"],\"created\":\"2026-07-01T00:00:00Z\",\"cssclasses\":[],\"publish\":false,\"rating\":4.5}",
+  "parsed_body": {
+   "text": "Body text #body-tag\n"
+  },
+  "tags": [
+   "body-tag"
+  ],
+  "revision": "6e382cc7fe1deaaac6f663a13306fed57899d2180a8c5a70775d216717c50dab",
+  "lines": [
+   "---",
+   "aliases: [A, B]",
+   "cssclasses: []",
+   "publish: false",
+   "created: 2026-07-01",
+   "rating: 4.5",
+   "---",
+   "Body text #body-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "aliases: [a, b]",
+   "cssclasses: []",
+   "publish: false",
+   "created: 2026-07-01",
+   "rating: 4.5",
+   "---",
+   "body text #body-tag",
+   ""
+  ]
+ },
+ {
+  "content": {},
+  "front": {},
+  "body": {},
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {},
+  "tags": [],
+  "revision": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "lines": [
+   ""
+  ],
+  "folded_lines": [
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "No frontmatter at all.\n"
+  },
+  "front": {},
+  "body": {
+   "text": "No frontmatter at all.\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "No frontmatter at all.\n"
+  },
+  "tags": [],
+  "revision": "59ffdf64e6152a581c0c44e9f43b7f000f0d466b305fccb964b1d5edde0af59f",
+  "lines": [
+   "No frontmatter at all.",
+   ""
+  ],
+  "folded_lines": [
+   "no frontmatter at all.",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n"
+  },
+  "front": {},
+  "body": {
+   "text": "---\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "---\n"
+  },
+  "tags": [],
+  "revision": "f52d711103d50a437830c6fbcd04fb4bab49a0f82f6d26d1c791c6e8488dd090",
+  "lines": [
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---"
+  },
+  "front": {},
+  "body": {
+   "text": "---"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "---"
+  },
+  "tags": [],
+  "revision": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+  "lines": [
+   "---"
+  ],
+  "folded_lines": [
+   "---"
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n---\n"
+  },
+  "front": {},
+  "body": {},
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {},
+  "tags": [],
+  "revision": "d487269d2de0655a9ed127c83b0d1006d724e600385b32f4f4b39893c1e0164b",
+  "lines": [
+   "---",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n---"
+  },
+  "front": {},
+  "body": {},
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {},
+  "tags": [],
+  "revision": "fb21d87d9fd873b6726f71e741548e82bcc49d7d1278717de0c9e4c97beebe44",
+  "lines": [
+   "---",
+   "---"
+  ],
+  "folded_lines": [
+   "---",
+   "---"
+  ]
+ },
+ {
+  "content": {
+   "text": "---\n\n---\nbody"
+  },
+  "front": {},
+  "body": {
+   "text": "body"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "body"
+  },
+  "tags": [],
+  "revision": "856651d04bbc47f56eda8e40d1248cf9b7ab60685e02b19e30e10be633a9418d",
+  "lines": [
+   "---",
+   "",
+   "---",
+   "body"
+  ],
+  "folded_lines": [
+   "---",
+   "",
+   "---",
+   "body"
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: x\n"
+  },
+  "front": {},
+  "body": {
+   "text": "---\ntitle: x\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "---\ntitle: x\n"
+  },
+  "tags": [],
+  "revision": "194bc881dd73d6eec974918e1a20d573ee62ffc93cf8c6fafe1b4117724982e1",
+  "lines": [
+   "---",
+   "title: x",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: x",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: x\n...\nafter dots\n"
+  },
+  "front": {
+   "text": "title: x"
+  },
+  "body": {
+   "text": "after dots\n"
+  },
+  "has_front": true,
+  "values": {
+   "title": "x"
+  },
+  "values_json": "{\"title\":\"x\"}",
+  "parsed_body": {
+   "text": "after dots\n"
+  },
+  "tags": [],
+  "revision": "443e2a84de058581760139515636d11f132c4d52e3150da3c0c5106dd6f65eb7",
+  "lines": [
+   "---",
+   "title: x",
+   "...",
+   "after dots",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: x",
+   "...",
+   "after dots",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\r\ntitle: CRLF\r\ntags: [a]\r\n---\r\nBody\r\n#crlf-tag\r\n"
+  },
+  "front": {
+   "text": "title: CRLF\r\ntags: [a]"
+  },
+  "body": {
+   "text": "Body\r\n#crlf-tag\r\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": [
+    "a"
+   ],
+   "title": "CRLF"
+  },
+  "values_json": "{\"tags\":[\"a\"],\"title\":\"CRLF\"}",
+  "parsed_body": {
+   "text": "Body\r\n#crlf-tag\r\n"
+  },
+  "tags": [
+   "a",
+   "crlf-tag"
+  ],
+  "revision": "c70a6fc48be1d9a8ea009b9534b4e88ac3b8ba910509e1f8bee6183ab126cf50",
+  "lines": [
+   "---",
+   "title: CRLF",
+   "tags: [a]",
+   "---",
+   "Body",
+   "#crlf-tag",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: crlf",
+   "tags: [a]",
+   "---",
+   "body",
+   "#crlf-tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "﻿---\ntitle: BOM\ntags: bom\n---\n#after-bom\n"
+  },
+  "front": {
+   "text": "title: BOM\ntags: bom"
+  },
+  "body": {
+   "text": "#after-bom\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": "bom",
+   "title": "BOM"
+  },
+  "values_json": "{\"tags\":\"bom\",\"title\":\"BOM\"}",
+  "parsed_body": {
+   "text": "#after-bom\n"
+  },
+  "tags": [
+   "after-bom",
+   "bom"
+  ],
+  "revision": "bbdb6ccf372262f502816df64aa65d47f625b8e921c912504938c3f54dcada86",
+  "lines": [
+   "---",
+   "title: BOM",
+   "tags: bom",
+   "---",
+   "#after-bom",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: bom",
+   "tags: bom",
+   "---",
+   "#after-bom",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "﻿#bom-first tag\n"
+  },
+  "front": {},
+  "body": {
+   "text": "﻿#bom-first tag\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "﻿#bom-first tag\n"
+  },
+  "tags": [
+   "bom-first"
+  ],
+  "revision": "e09021e639ede6090a549cb11a5c7981849017808330b708be6224e360ad5fe0",
+  "lines": [
+   "#bom-first tag",
+   ""
+  ],
+  "folded_lines": [
+   "#bom-first tag",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "﻿﻿---\na: 1\n---\n"
+  },
+  "front": {},
+  "body": {
+   "text": "﻿﻿---\na: 1\n---\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "﻿﻿---\na: 1\n---\n"
+  },
+  "tags": [],
+  "revision": "a697d2fca6fc03f68ca60bf2a46b65d2fc68f3ac859d97da7897c84e10301f02",
+  "lines": [
+   "﻿---",
+   "a: 1",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "﻿---",
+   "a: 1",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": " ---\ntitle: indented fence\n---\n"
+  },
+  "front": {},
+  "body": {
+   "text": " ---\ntitle: indented fence\n---\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": " ---\ntitle: indented fence\n---\n"
+  },
+  "tags": [],
+  "revision": "b1dc341323e0ea654d554d3c334573d40c3be382ddbd95f6f6df0f209f56069c",
+  "lines": [
+   " ---",
+   "title: indented fence",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   " ---",
+   "title: indented fence",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "--- \ntitle: space after fence\n---\n"
+  },
+  "front": {},
+  "body": {
+   "text": "--- \ntitle: space after fence\n---\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "--- \ntitle: space after fence\n---\n"
+  },
+  "tags": [],
+  "revision": "ef79968e50eadb7205e670054db508b7f58435563c713e04c07c957fef6304d6",
+  "lines": [
+   "--- ",
+   "title: space after fence",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "--- ",
+   "title: space after fence",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "----\ntitle: four\n----\n"
+  },
+  "front": {},
+  "body": {
+   "text": "----\ntitle: four\n----\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "----\ntitle: four\n----\n"
+  },
+  "tags": [],
+  "revision": "d541e19d0538690aec7370a0db6cf692a17c88ee25f903b0b960bbb1816fb9b6",
+  "lines": [
+   "----",
+   "title: four",
+   "----",
+   ""
+  ],
+  "folded_lines": [
+   "----",
+   "title: four",
+   "----",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: x\n--- \nnot closed by space\n"
+  },
+  "front": {},
+  "body": {
+   "text": "---\ntitle: x\n--- \nnot closed by space\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "---\ntitle: x\n--- \nnot closed by space\n"
+  },
+  "tags": [],
+  "revision": "1cf7251076c861804d69ed82fa1dcdef38f6fa46b2c56866109061254865d3d3",
+  "lines": [
+   "---",
+   "title: x",
+   "--- ",
+   "not closed by space",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: x",
+   "--- ",
+   "not closed by space",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: x\n---\n---\nsecond fence in body\n"
+  },
+  "front": {
+   "text": "title: x"
+  },
+  "body": {
+   "text": "---\nsecond fence in body\n"
+  },
+  "has_front": true,
+  "values": {
+   "title": "x"
+  },
+  "values_json": "{\"title\":\"x\"}",
+  "parsed_body": {
+   "text": "---\nsecond fence in body\n"
+  },
+  "tags": [],
+  "revision": "97692a2f2dbe456e606bdaefbaadaf2b333b3c2834ac854b6ea7cbfd5e5163fd",
+  "lines": [
+   "---",
+   "title: x",
+   "---",
+   "---",
+   "second fence in body",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: x",
+   "---",
+   "---",
+   "second fence in body",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "text\n---\ntitle: late\n---\n"
+  },
+  "front": {},
+  "body": {
+   "text": "text\n---\ntitle: late\n---\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "text\n---\ntitle: late\n---\n"
+  },
+  "tags": [],
+  "revision": "d56d6e76f2ccd7a2038cd7d46d26641a7bfcf355ec0f6b423b2361120f09473f",
+  "lines": [
+   "text",
+   "---",
+   "title: late",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "text",
+   "---",
+   "title: late",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: x\n ---\nindented closer\n---\nreal\n"
+  },
+  "front": {
+   "text": "title: x\n ---\nindented closer"
+  },
+  "body": {
+   "text": "real\n"
+  },
+  "has_front": true,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "real\n"
+  },
+  "tags": [],
+  "revision": "612f81005791719a25e26eb972164e02044bb566b1ef3a7231536f84e3790ae7",
+  "lines": [
+   "---",
+   "title: x",
+   " ---",
+   "indented closer",
+   "---",
+   "real",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: x",
+   " ---",
+   "indented closer",
+   "---",
+   "real",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: only cr\r---\rbody"
+  },
+  "front": {},
+  "body": {
+   "text": "---\ntitle: only cr\r---\rbody"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "---\ntitle: only cr\r---\rbody"
+  },
+  "tags": [],
+  "revision": "c75b7b5efbc07c6c38a1659d1c2019730e0f7fd91341e11569d44d8c1850443a",
+  "lines": [
+   "---",
+   "title: only cr",
+   "---",
+   "body"
+  ],
+  "folded_lines": [
+   "---",
+   "title: only cr",
+   "---",
+   "body"
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: x\n---"
+  },
+  "front": {
+   "text": "title: x"
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "title": "x"
+  },
+  "values_json": "{\"title\":\"x\"}",
+  "parsed_body": {},
+  "tags": [],
+  "revision": "9cf7f3d1f469141be7a01942f32a066657c6cf11ec0eff441cc60b234ce22d33",
+  "lines": [
+   "---",
+   "title: x",
+   "---"
+  ],
+  "folded_lines": [
+   "---",
+   "title: x",
+   "---"
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntitle: x\n---\n\n\n#spaced\n"
+  },
+  "front": {
+   "text": "title: x"
+  },
+  "body": {
+   "text": "\n\n#spaced\n"
+  },
+  "has_front": true,
+  "values": {
+   "title": "x"
+  },
+  "values_json": "{\"title\":\"x\"}",
+  "parsed_body": {
+   "text": "\n\n#spaced\n"
+  },
+  "tags": [
+   "spaced"
+  ],
+  "revision": "9dd5391a5a3e78662f694dbe15870bbcae6c2f53c2585ca867bd542ea206d044",
+  "lines": [
+   "---",
+   "title: x",
+   "---",
+   "",
+   "",
+   "#spaced",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "title: x",
+   "---",
+   "",
+   "",
+   "#spaced",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: [fm]\n---\n#one #two/three #four-five #six_seven #a/b/c/ #/bad #123 #1a #a1 # heading\n##double #ñandú #日本 #éx\n"
+  },
+  "front": {
+   "text": "tags: [fm]"
+  },
+  "body": {
+   "text": "#one #two/three #four-five #six_seven #a/b/c/ #/bad #123 #1a #a1 # heading\n##double #ñandú #日本 #éx\n"
+  },
+  "has_front": true,
+  "values": {
+   "tags": [
+    "fm"
+   ]
+  },
+  "values_json": "{\"tags\":[\"fm\"]}",
+  "parsed_body": {
+   "text": "#one #two/three #four-five #six_seven #a/b/c/ #/bad #123 #1a #a1 # heading\n##double #ñandú #日本 #éx\n"
+  },
+  "tags": [
+   "1a",
+   "a/b/c",
+   "a1",
+   "éx",
+   "fm",
+   "four-five",
+   "one",
+   "six_seven",
+   "two/three",
+   "ñandú",
+   "日本"
+  ],
+  "revision": "cf38ad57b84ecdd8c24b91df2ecebf7dc1171019d6242a3ef41c5d50164706f5",
+  "lines": [
+   "---",
+   "tags: [fm]",
+   "---",
+   "#one #two/three #four-five #six_seven #a/b/c/ #/bad #123 #1a #a1 # heading",
+   "##double #ñandú #日本 #éx",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: [fm]",
+   "---",
+   "#one #two/three #four-five #six_seven #a/b/c/ #/bad #123 #1a #a1 # heading",
+   "##double #nandu #日本 #ex",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "word#notatag (#paren) [#bracket] \"#quoted\" #end.\n#dot.tag #semi;colon #excl! #q? a\t#tabbed #nbsp　#ideo\n"
+  },
+  "front": {},
+  "body": {
+   "text": "word#notatag (#paren) [#bracket] \"#quoted\" #end.\n#dot.tag #semi;colon #excl! #q? a\t#tabbed #nbsp　#ideo\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "word#notatag (#paren) [#bracket] \"#quoted\" #end.\n#dot.tag #semi;colon #excl! #q? a\t#tabbed #nbsp　#ideo\n"
+  },
+  "tags": [
+   "dot",
+   "end",
+   "excl",
+   "ideo",
+   "nbsp",
+   "q",
+   "semi",
+   "tabbed"
+  ],
+  "revision": "99c40282ed41f9eb975beb5ce7961c81a9084a03da743eed1cbb8ac3f3045988",
+  "lines": [
+   "word#notatag (#paren) [#bracket] \"#quoted\" #end.",
+   "#dot.tag #semi;colon #excl! #q? a\t#tabbed #nbsp　#ideo",
+   ""
+  ],
+  "folded_lines": [
+   "word#notatag (#paren) [#bracket] \"#quoted\" #end.",
+   "#dot.tag #semi;colon #excl! #q? a\t#tabbed #nbsp　#ideo",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "`#code` and ``#double `tick` #inside`` then #real\n` #unclosed tick #visible\n``` not a fence ``` #inline\n"
+  },
+  "front": {},
+  "body": {
+   "text": "`#code` and ``#double `tick` #inside`` then #real\n` #unclosed tick #visible\n``` not a fence ``` #inline\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "`#code` and ``#double `tick` #inside`` then #real\n` #unclosed tick #visible\n``` not a fence ``` #inline\n"
+  },
+  "tags": [
+   "inline",
+   "real",
+   "unclosed",
+   "visible"
+  ],
+  "revision": "d42074f29a84d5ee16599d04b85624cac96ffb23a6b036b3bdc1f069bdc01686",
+  "lines": [
+   "`#code` and ``#double `tick` #inside`` then #real",
+   "` #unclosed tick #visible",
+   "``` not a fence ``` #inline",
+   ""
+  ],
+  "folded_lines": [
+   "`#code` and ``#double `tick` #inside`` then #real",
+   "` #unclosed tick #visible",
+   "``` not a fence ``` #inline",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "```\n#in-fence\n```\n#after-fence\n~~~\n#in-tilde\n~~~\n#after-tilde\n"
+  },
+  "front": {},
+  "body": {
+   "text": "```\n#in-fence\n```\n#after-fence\n~~~\n#in-tilde\n~~~\n#after-tilde\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "```\n#in-fence\n```\n#after-fence\n~~~\n#in-tilde\n~~~\n#after-tilde\n"
+  },
+  "tags": [
+   "after-fence",
+   "after-tilde"
+  ],
+  "revision": "65607c5f8fc1adf8942cc4937a9e89eba2bcc950620c0cab59229858b142be55",
+  "lines": [
+   "```",
+   "#in-fence",
+   "```",
+   "#after-fence",
+   "~~~",
+   "#in-tilde",
+   "~~~",
+   "#after-tilde",
+   ""
+  ],
+  "folded_lines": [
+   "```",
+   "#in-fence",
+   "```",
+   "#after-fence",
+   "~~~",
+   "#in-tilde",
+   "~~~",
+   "#after-tilde",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "```js\n#lang-fence\n````\n#still-in\n```\n#out\n"
+  },
+  "front": {},
+  "body": {
+   "text": "```js\n#lang-fence\n````\n#still-in\n```\n#out\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "```js\n#lang-fence\n````\n#still-in\n```\n#out\n"
+  },
+  "tags": [
+   "still-in"
+  ],
+  "revision": "53497d0dab996b88088b232cde1100ca28ffd156e7a71aef94ae7e88d50cc51d",
+  "lines": [
+   "```js",
+   "#lang-fence",
+   "````",
+   "#still-in",
+   "```",
+   "#out",
+   ""
+  ],
+  "folded_lines": [
+   "```js",
+   "#lang-fence",
+   "````",
+   "#still-in",
+   "```",
+   "#out",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "````\n```\n#nested\n```\n````\n#done\n"
+  },
+  "front": {},
+  "body": {
+   "text": "````\n```\n#nested\n```\n````\n#done\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "````\n```\n#nested\n```\n````\n#done\n"
+  },
+  "tags": [
+   "done"
+  ],
+  "revision": "17ae669eb0801103eb6a550e31e0b73429e744296f310f8b3cba386e0b6d7dd4",
+  "lines": [
+   "````",
+   "```",
+   "#nested",
+   "```",
+   "````",
+   "#done",
+   ""
+  ],
+  "folded_lines": [
+   "````",
+   "```",
+   "#nested",
+   "```",
+   "````",
+   "#done",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "  ```\n#indented-fence\n  ```\n#x\n"
+  },
+  "front": {},
+  "body": {
+   "text": "  ```\n#indented-fence\n  ```\n#x\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "  ```\n#indented-fence\n  ```\n#x\n"
+  },
+  "tags": [
+   "x"
+  ],
+  "revision": "ec0696916573493ec79af9b37e145efa34b9f724a845df3b17ba77a218bdcb4e",
+  "lines": [
+   "  ```",
+   "#indented-fence",
+   "  ```",
+   "#x",
+   ""
+  ],
+  "folded_lines": [
+   "  ```",
+   "#indented-fence",
+   "  ```",
+   "#x",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "~~~\n```\n#mixed\n~~~\n#y\n"
+  },
+  "front": {},
+  "body": {
+   "text": "~~~\n```\n#mixed\n~~~\n#y\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "~~~\n```\n#mixed\n~~~\n#y\n"
+  },
+  "tags": [
+   "y"
+  ],
+  "revision": "daf2ee7df7796934ddf7814007089f3346223f15741972ba74969d8be844b6f1",
+  "lines": [
+   "~~~",
+   "```",
+   "#mixed",
+   "~~~",
+   "#y",
+   ""
+  ],
+  "folded_lines": [
+   "~~~",
+   "```",
+   "#mixed",
+   "~~~",
+   "#y",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "```\n#never-closed\n#still\n"
+  },
+  "front": {},
+  "body": {
+   "text": "```\n#never-closed\n#still\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "```\n#never-closed\n#still\n"
+  },
+  "tags": [],
+  "revision": "0dde358a18c533a1a32edca5c29083cd5430b4175b770a090334b3f999da6e4d",
+  "lines": [
+   "```",
+   "#never-closed",
+   "#still",
+   ""
+  ],
+  "folded_lines": [
+   "```",
+   "#never-closed",
+   "#still",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "~~\n#two-tildes\n"
+  },
+  "front": {},
+  "body": {
+   "text": "~~\n#two-tildes\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "~~\n#two-tildes\n"
+  },
+  "tags": [
+   "two-tildes"
+  ],
+  "revision": "7d46e44937720cd6d956dac2cf3741fbe50b8fa9ad63f64c0ed87af9add58285",
+  "lines": [
+   "~~",
+   "#two-tildes",
+   ""
+  ],
+  "folded_lines": [
+   "~~",
+   "#two-tildes",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "```a`b\n#not-a-fence\n"
+  },
+  "front": {},
+  "body": {
+   "text": "```a`b\n#not-a-fence\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "```a`b\n#not-a-fence\n"
+  },
+  "tags": [
+   "not-a-fence"
+  ],
+  "revision": "16ec4d22008eb7ca3bf6573ea8a04c8ccf3dade70e0c510af6f2884594fbeea0",
+  "lines": [
+   "```a`b",
+   "#not-a-fence",
+   ""
+  ],
+  "folded_lines": [
+   "```a`b",
+   "#not-a-fence",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "~~~a~b\n#tilde-fence\n~~~ \n#closed-with-space\n"
+  },
+  "front": {},
+  "body": {
+   "text": "~~~a~b\n#tilde-fence\n~~~ \n#closed-with-space\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "~~~a~b\n#tilde-fence\n~~~ \n#closed-with-space\n"
+  },
+  "tags": [
+   "closed-with-space"
+  ],
+  "revision": "d22cf8ec886a78fc4d7085ea272c798defc2f4d1fe1cb08bb6da09a881fe8daa",
+  "lines": [
+   "~~~a~b",
+   "#tilde-fence",
+   "~~~ ",
+   "#closed-with-space",
+   ""
+  ],
+  "folded_lines": [
+   "~~~a~b",
+   "#tilde-fence",
+   "~~~ ",
+   "#closed-with-space",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "```\n#f\n``` x\n#not-closed-by-text\n```\n#z\n"
+  },
+  "front": {},
+  "body": {
+   "text": "```\n#f\n``` x\n#not-closed-by-text\n```\n#z\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "```\n#f\n``` x\n#not-closed-by-text\n```\n#z\n"
+  },
+  "tags": [
+   "z"
+  ],
+  "revision": "3c340d7a26805c728597e31c550a26b80f7a1964ae664fe9f13ca3265eda19ff",
+  "lines": [
+   "```",
+   "#f",
+   "``` x",
+   "#not-closed-by-text",
+   "```",
+   "#z",
+   ""
+  ],
+  "folded_lines": [
+   "```",
+   "#f",
+   "``` x",
+   "#not-closed-by-text",
+   "```",
+   "#z",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "#a #A #a #b\n#b\n"
+  },
+  "front": {},
+  "body": {
+   "text": "#a #A #a #b\n#b\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "#a #A #a #b\n#b\n"
+  },
+  "tags": [
+   "A",
+   "a",
+   "b"
+  ],
+  "revision": "c0433fb75f2743ac5f566a0b8c6b2d855d432190ac068b1506b0c0352934b795",
+  "lines": [
+   "#a #A #a #b",
+   "#b",
+   ""
+  ],
+  "folded_lines": [
+   "#a #a #a #b",
+   "#b",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "#-dash #_under #a- #a/ #a//b #a/1 #1/a #12/34\n"
+  },
+  "front": {},
+  "body": {
+   "text": "#-dash #_under #a- #a/ #a//b #a/1 #1/a #12/34\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "#-dash #_under #a- #a/ #a//b #a/1 #1/a #12/34\n"
+  },
+  "tags": [
+   "-dash",
+   "1/a",
+   "12/34",
+   "_under",
+   "a",
+   "a-",
+   "a//b",
+   "a/1"
+  ],
+  "revision": "085cdc96fc7e74efa231dc8db236c4c5da7f5771175edd683677930991342a8e",
+  "lines": [
+   "#-dash #_under #a- #a/ #a//b #a/1 #1/a #12/34",
+   ""
+  ],
+  "folded_lines": [
+   "#-dash #_under #a- #a/ #a//b #a/1 #1/a #12/34",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "\t #lead-tab\n    #indented\n"
+  },
+  "front": {},
+  "body": {
+   "text": "\t #lead-tab\n    #indented\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "\t #lead-tab\n    #indented\n"
+  },
+  "tags": [
+   "indented",
+   "lead-tab"
+  ],
+  "revision": "731b0f8dae5e3c9747d06a0c00cc9a26d5bf672d44a68d6a9506c1f4a6cc9535",
+  "lines": [
+   "\t #lead-tab",
+   "    #indented",
+   ""
+  ],
+  "folded_lines": [
+   "\t #lead-tab",
+   "    #indented",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "#tag\r\n#crlf\r\n\r#cr-only\r"
+  },
+  "front": {},
+  "body": {
+   "text": "#tag\r\n#crlf\r\n\r#cr-only\r"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "#tag\r\n#crlf\r\n\r#cr-only\r"
+  },
+  "tags": [
+   "cr-only",
+   "crlf",
+   "tag"
+  ],
+  "revision": "c7693b15265bb0493dded5df8339a0e28281e90349f8765b853c1f647986911b",
+  "lines": [
+   "#tag",
+   "#crlf",
+   "",
+   "#cr-only",
+   ""
+  ],
+  "folded_lines": [
+   "#tag",
+   "#crlf",
+   "",
+   "#cr-only",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "#𝒜math #🎉emoji #a🎉b #٣ #٣a #a٣ #Ⅷ\n"
+  },
+  "front": {},
+  "body": {
+   "text": "#𝒜math #🎉emoji #a🎉b #٣ #٣a #a٣ #Ⅷ\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "#𝒜math #🎉emoji #a🎉b #٣ #٣a #a٣ #Ⅷ\n"
+  },
+  "tags": [
+   "a",
+   "a٣",
+   "٣a",
+   "𝒜math"
+  ],
+  "revision": "96f35adad0f3deefa63edec5f25244ff2e3072b16f198f78fdb556afa9dae679",
+  "lines": [
+   "#𝒜math #🎉emoji #a🎉b #٣ #٣a #a٣ #Ⅷ",
+   ""
+  ],
+  "folded_lines": [
+   "#𝒜math #🎉emoji #a🎉b #٣ #٣a #a٣ #ⅷ",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "text #a#b #c,d #e.f #g'h #i\"j\n"
+  },
+  "front": {},
+  "body": {
+   "text": "text #a#b #c,d #e.f #g'h #i\"j\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "text #a#b #c,d #e.f #g'h #i\"j\n"
+  },
+  "tags": [
+   "a",
+   "c",
+   "e",
+   "g",
+   "i"
+  ],
+  "revision": "63e25889eaf8a6df78dca1a8c4c679e147cfe14f3e289c65185e8cb8232771dc",
+  "lines": [
+   "text #a#b #c,d #e.f #g'h #i\"j",
+   ""
+  ],
+  "folded_lines": [
+   "text #a#b #c,d #e.f #g'h #i\"j",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "#tag1\n\n\n#tag2"
+  },
+  "front": {},
+  "body": {
+   "text": "#tag1\n\n\n#tag2"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "#tag1\n\n\n#tag2"
+  },
+  "tags": [
+   "tag1",
+   "tag2"
+  ],
+  "revision": "690c1b373a66477632392ed18784c1c21c7c2f0273dc019d4aeb444f18b03996",
+  "lines": [
+   "#tag1",
+   "",
+   "",
+   "#tag2"
+  ],
+  "folded_lines": [
+   "#tag1",
+   "",
+   "",
+   "#tag2"
+  ]
+ },
+ {
+  "content": {
+   "text": "#"
+  },
+  "front": {},
+  "body": {
+   "text": "#"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "#"
+  },
+  "tags": [],
+  "revision": "334359b90efed75da5f0ada1d5e6b256f4a6bd0aee7eb39c0f90182a021ffc8b",
+  "lines": [
+   "#"
+  ],
+  "folded_lines": [
+   "#"
+  ]
+ },
+ {
+  "content": {
+   "text": "line one\nline two\r\nline three\rline four\n\nlast"
+  },
+  "front": {},
+  "body": {
+   "text": "line one\nline two\r\nline three\rline four\n\nlast"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "line one\nline two\r\nline three\rline four\n\nlast"
+  },
+  "tags": [],
+  "revision": "4faa36e1a7c02049f62a25e304075bfb890f147b1bb24091bae23458963f05f7",
+  "lines": [
+   "line one",
+   "line two",
+   "line three",
+   "line four",
+   "",
+   "last"
+  ],
+  "folded_lines": [
+   "line one",
+   "line two",
+   "line three",
+   "line four",
+   "",
+   "last"
+  ]
+ },
+ {
+  "content": {
+   "text": "trailing newline\n"
+  },
+  "front": {},
+  "body": {
+   "text": "trailing newline\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "trailing newline\n"
+  },
+  "tags": [],
+  "revision": "e23b163ed8d06b186693c8524fbbabaa0b1b27a50de20af4bf2194315f4b3a2e",
+  "lines": [
+   "trailing newline",
+   ""
+  ],
+  "folded_lines": [
+   "trailing newline",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "\n\n"
+  },
+  "front": {},
+  "body": {
+   "text": "\n\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "\n\n"
+  },
+  "tags": [],
+  "revision": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+  "lines": [
+   "",
+   "",
+   ""
+  ],
+  "folded_lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "\r\n\r\n"
+  },
+  "front": {},
+  "body": {
+   "text": "\r\n\r\n"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "\r\n\r\n"
+  },
+  "tags": [],
+  "revision": "dba5166ad9db9ba648c1032ebbd34dcd0d085b50023b839ef5c68ca1db93a563",
+  "lines": [
+   "",
+   "",
+   ""
+  ],
+  "folded_lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "\r"
+  },
+  "front": {},
+  "body": {
+   "text": "\r"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "\r"
+  },
+  "tags": [],
+  "revision": "9d1e0e2d9459d06523ad13e28a4093c2316baafe7aec5b25f30eba2e113599c4",
+  "lines": [
+   "",
+   ""
+  ],
+  "folded_lines": [
+   "",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "a\rb\r\nc\n\rd"
+  },
+  "front": {},
+  "body": {
+   "text": "a\rb\r\nc\n\rd"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "text": "a\rb\r\nc\n\rd"
+  },
+  "tags": [],
+  "revision": "4d9403ba30602c7d37302150d47afe4ca6da9acbd7fc158a2fd107cdda13a7f6",
+  "lines": [
+   "a",
+   "b",
+   "c",
+   "",
+   "d"
+  ],
+  "folded_lines": [
+   "a",
+   "b",
+   "c",
+   "",
+   "d"
+  ]
+ },
+ {
+  "content": {
+   "hex": "62616420ff20627974657320237461670a"
+  },
+  "front": {},
+  "body": {
+   "hex": "62616420ff20627974657320237461670a"
+  },
+  "has_front": false,
+  "values": {},
+  "values_json": "{}",
+  "parsed_body": {
+   "hex": "62616420ff20627974657320237461670a"
+  },
+  "tags": [
+   "tag"
+  ],
+  "revision": "2c5067dc28a9d39fa0dff417cd255c895804b023281fc30833d40b794c25d12d",
+  "lines": null,
+  "folded_lines": null
+ },
+ {
+  "content": {
+   "text": "---\ntags:\n  - Alpha\n  - alpha\n  - ALPHA/beta\ntag: [gamma, 7, 1.5, false]\n---\n#delta #Alpha\n"
+  },
+  "front": {
+   "text": "tags:\n  - Alpha\n  - alpha\n  - ALPHA/beta\ntag: [gamma, 7, 1.5, false]"
+  },
+  "body": {
+   "text": "#delta #Alpha\n"
+  },
+  "has_front": true,
+  "values": {
+   "tag": [
+    "gamma",
+    7,
+    1.5,
+    false
+   ],
+   "tags": [
+    "Alpha",
+    "alpha",
+    "ALPHA/beta"
+   ]
+  },
+  "values_json": "{\"tag\":[\"gamma\",7,1.5,false],\"tags\":[\"Alpha\",\"alpha\",\"ALPHA/beta\"]}",
+  "parsed_body": {
+   "text": "#delta #Alpha\n"
+  },
+  "tags": [
+   "1.5",
+   "7",
+   "ALPHA/beta",
+   "Alpha",
+   "alpha",
+   "delta",
+   "false",
+   "gamma"
+  ],
+  "revision": "fe80d12b559be35df5b606928cb1756d8172b430327fc324ddeda502b21c43e4",
+  "lines": [
+   "---",
+   "tags:",
+   "  - Alpha",
+   "  - alpha",
+   "  - ALPHA/beta",
+   "tag: [gamma, 7, 1.5, false]",
+   "---",
+   "#delta #Alpha",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags:",
+   "  - alpha",
+   "  - alpha",
+   "  - alpha/beta",
+   "tag: [gamma, 7, 1.5, false]",
+   "---",
+   "#delta #alpha",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: \"quoted, list\"\n---\n"
+  },
+  "front": {
+   "text": "tags: \"quoted, list\""
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "tags": "quoted, list"
+  },
+  "values_json": "{\"tags\":\"quoted, list\"}",
+  "parsed_body": {},
+  "tags": [
+   "list",
+   "quoted"
+  ],
+  "revision": "427066815ce7a0a6a4b7ac742bab872bf86ea8d202d24af6f25f0a9b0c17dcd5",
+  "lines": [
+   "---",
+   "tags: \"quoted, list\"",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: \"quoted, list\"",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: |\n  block, of\n  tags\n---\n"
+  },
+  "front": {
+   "text": "tags: |\n  block, of\n  tags"
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "tags": "block, of\ntags"
+  },
+  "values_json": "{\"tags\":\"block, of\\ntags\"}",
+  "parsed_body": {},
+  "tags": [
+   "block",
+   "of\ntags"
+  ],
+  "revision": "f9f47291da24ee34b80e00aa56f904fda291b17962ae1c76ba280c731be82158",
+  "lines": [
+   "---",
+   "tags: |",
+   "  block, of",
+   "  tags",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: |",
+   "  block, of",
+   "  tags",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags:\n  - \"  spaced  \"\n  - \"#hash\"\n  - \"##two\"\n  - \"\"\n  - \"#\"\n  - ~\n---\n"
+  },
+  "front": {
+   "text": "tags:\n  - \"  spaced  \"\n  - \"#hash\"\n  - \"##two\"\n  - \"\"\n  - \"#\"\n  - ~"
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "tags": [
+    "  spaced  ",
+    "#hash",
+    "##two",
+    "",
+    "#",
+    null
+   ]
+  },
+  "values_json": "{\"tags\":[\"  spaced  \",\"#hash\",\"##two\",\"\",\"#\",null]}",
+  "parsed_body": {},
+  "tags": [
+   "#two",
+   "hash",
+   "spaced"
+  ],
+  "revision": "6279d790997976c39087aeadd310bbebe2b052d280d4d438fe6cf06ec70011c3",
+  "lines": [
+   "---",
+   "tags:",
+   "  - \"  spaced  \"",
+   "  - \"#hash\"",
+   "  - \"##two\"",
+   "  - \"\"",
+   "  - \"#\"",
+   "  - ~",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags:",
+   "  - \"  spaced  \"",
+   "  - \"#hash\"",
+   "  - \"##two\"",
+   "  - \"\"",
+   "  - \"#\"",
+   "  - ~",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: 2026-07-10\n---\n"
+  },
+  "front": {
+   "text": "tags: 2026-07-10"
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "tags": "2026-07-10T00:00:00Z"
+  },
+  "values_json": "{\"tags\":\"2026-07-10T00:00:00Z\"}",
+  "parsed_body": {},
+  "tags": [
+   "2026-07-10 00:00:00 +0000 UTC"
+  ],
+  "revision": "62e36bda565abbe42a23e1a6a86c0c70a1883b02f35df6afa9aebbcb513368b8",
+  "lines": [
+   "---",
+   "tags: 2026-07-10",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: 2026-07-10",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: [2026-07-10, 0x10, 1e3, .inf, yes]\n---\n"
+  },
+  "front": {
+   "text": "tags: [2026-07-10, 0x10, 1e3, .inf, yes]"
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "tags": [
+    "2026-07-10T00:00:00Z",
+    16,
+    1000,
+    "+Inf",
+    "yes"
+   ]
+  },
+  "values_json": "{\"tags\":[\"2026-07-10T00:00:00Z\",16,1000,\"+Inf\",\"yes\"]}",
+  "parsed_body": {},
+  "tags": [
+   "+Inf",
+   "1000",
+   "16",
+   "2026-07-10 00:00:00 +0000 UTC",
+   "yes"
+  ],
+  "revision": "45918a6eb70f21d07186b8b2e0d49d792a6275546753a91ade9d7c1dd273c540",
+  "lines": [
+   "---",
+   "tags: [2026-07-10, 0x10, 1e3, .inf, yes]",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: [2026-07-10, 0x10, 1e3, .inf, yes]",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\ntags: 1.0\ntag: 100000000000000000000000\n---\n"
+  },
+  "front": {
+   "text": "tags: 1.0\ntag: 100000000000000000000000"
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "tag": 1e+23,
+   "tags": 1
+  },
+  "values_json": "{\"tag\":1e+23,\"tags\":1}",
+  "parsed_body": {},
+  "tags": [
+   "1",
+   "1e+23"
+  ],
+  "revision": "8bda49b8dd9ff8b50cb1b3011abc293d6052b025ca016fe83b03a123b7753ef6",
+  "lines": [
+   "---",
+   "tags: 1.0",
+   "tag: 100000000000000000000000",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: 1.0",
+   "tag: 100000000000000000000000",
+   "---",
+   ""
+  ]
+ },
+ {
+  "content": {
+   "text": "---\nTags: [upper]\nTAG: x\n---\n"
+  },
+  "front": {
+   "text": "Tags: [upper]\nTAG: x"
+  },
+  "body": {},
+  "has_front": true,
+  "values": {
+   "TAG": "x",
+   "Tags": [
+    "upper"
+   ]
+  },
+  "values_json": "{\"TAG\":\"x\",\"Tags\":[\"upper\"]}",
+  "parsed_body": {},
+  "tags": [],
+  "revision": "3c1204922e6148d5073d90879b491ae85682c109a6db1aa222f4d2c1499da82a",
+  "lines": [
+   "---",
+   "Tags: [upper]",
+   "TAG: x",
+   "---",
+   ""
+  ],
+  "folded_lines": [
+   "---",
+   "tags: [upper]",
+   "tag: x",
+   "---",
+   ""
+  ]
+ }
+]
