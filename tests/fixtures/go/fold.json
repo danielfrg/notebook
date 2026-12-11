@@ -1,0 +1,212 @@
+[
+ {
+  "in": {},
+  "out": {}
+ },
+ {
+  "in": {
+   "text": "Hello World"
+  },
+  "out": {
+   "text": "hello world"
+  }
+ },
+ {
+  "in": {
+   "text": "PEÑA"
+  },
+  "out": {
+   "text": "pena"
+  }
+ },
+ {
+  "in": {
+   "text": "Peña"
+  },
+  "out": {
+   "text": "pena"
+  }
+ },
+ {
+  "in": {
+   "text": "peña"
+  },
+  "out": {
+   "text": "pena"
+  }
+ },
+ {
+  "in": {
+   "text": "Ǆ ǅ ǆ"
+  },
+  "out": {
+   "text": "ǆ ǆ ǆ"
+  }
+ },
+ {
+  "in": {
+   "text": "ΑΒΓ ΣΊΣΥΦΟΣ"
+  },
+  "out": {
+   "text": "αβγ σισυφοσ"
+  }
+ },
+ {
+  "in": {
+   "text": "İstanbul ıi"
+  },
+  "out": {
+   "text": "istanbul ıi"
+  }
+ },
+ {
+  "in": {
+   "text": "STRASSE Straße ẞ"
+  },
+  "out": {
+   "text": "strasse straße ß"
+  }
+ },
+ {
+  "in": {
+   "text": "ﬁnal ﬂow"
+  },
+  "out": {
+   "text": "ﬁnal ﬂow"
+  }
+ },
+ {
+  "in": {
+   "text": "한글 텍스트"
+  },
+  "out": {
+   "text": "한글 텍스트"
+  }
+ },
+ {
+  "in": {
+   "text": "日本語 テキスト ガギグ"
+  },
+  "out": {
+   "text": "日本語 テキスト カキク"
+  }
+ },
+ {
+  "in": {
+   "text": "Ångström Å"
+  },
+  "out": {
+   "text": "angstrom a"
+  }
+ },
+ {
+  "in": {
+   "text": "é̂"
+  },
+  "out": {
+   "text": "e"
+  }
+ },
+ {
+  "in": {
+   "text": "́alone"
+  },
+  "out": {
+   "text": "alone"
+  }
+ },
+ {
+  "in": {
+   "text": "ŁÓDŹ Łódź"
+  },
+  "out": {
+   "text": "łodz łodz"
+  }
+ },
+ {
+  "in": {
+   "text": "Ærø Œuvre Ðð Þþ"
+  },
+  "out": {
+   "text": "ærø œuvre ðð þþ"
+  }
+ },
+ {
+  "in": {
+   "text": "ᏣᎳᎩ ꭰꭱ"
+  },
+  "out": {
+   "text": "ꮳꮃꭹ ꭰꭱ"
+  }
+ },
+ {
+  "in": {
+   "text": "𝒜𝒷 𐐀𐐨"
+  },
+  "out": {
+   "text": "𝒜𝒷 𐐨𐐨"
+  }
+ },
+ {
+  "in": {
+   "hex": "626164ff6279746573c3"
+  },
+  "out": {
+   "text": "bad�bytes�"
+  }
+ },
+ {
+  "in": {
+   "text": "Ⅷ ⅷ Ⓐⓐ"
+  },
+  "out": {
+   "text": "ⅷ ⅷ ⓐⓐ"
+  }
+ },
+ {
+  "in": {
+   "text": "ǅ"
+  },
+  "out": {
+   "text": "ǆ"
+  }
+ },
+ {
+  "in": {
+   "text": "ͅ"
+  },
+  "out": {}
+ },
+ {
+  "in": {
+   "text": "Οὐχὶ ταὐτὰ"
+  },
+  "out": {
+   "text": "ουχι ταυτα"
+  }
+ },
+ {
+  "in": {
+   "text": "ẞß"
+  },
+  "out": {
+   "text": "ßß"
+  }
+ },
+ {
+  "in": {
+   "text": "Tab\tNew\nLine"
+  },
+  "out": {
+   "text": "tab\tnew\nline"
+  }
+ },
+ {
+  "in": {
+   "text": "ÀÉÎÕÜ àéîõü"
+  },
+  "out": {
+   "text": "aeiou aeiou"
+  }
+ }
+]

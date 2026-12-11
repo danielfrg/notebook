@@ -1,0 +1,10911 @@
+{
+ "matches": [
+  {
+   "pattern": "Private",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "Private",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "Private",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "Private",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "Private",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "Private",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "private",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "private",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "private",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "private",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "private",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "Private/**",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "Private/**",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**/Private",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Projects/Private/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**/Private",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "**/Private",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "Private/*",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "Private/*",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "*",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Projects/Private/x.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "PrivateNotes.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "TRANSCRIPTS",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "100%.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "x/secret/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "?.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "*.md",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "**",
+   "match": true
+  },
+  {
+   "pattern": "*",
+   "path": "a/**/b",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Projects/Private/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "PrivateNotes.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "TRANSCRIPTS",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "100%.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "x/secret/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "?.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "*.md",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "**",
+   "match": true
+  },
+  {
+   "pattern": "**",
+   "path": "a/**/b",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "PrivateNotes.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "100%.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "?.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "*.md",
+   "match": true
+  },
+  {
+   "pattern": "*.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "*.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Projects/Private/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "PrivateNotes.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "100%.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "x/secret/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "?.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "*.md",
+   "match": true
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "**/*.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "transcripts",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "transcripts",
+   "path": "TRANSCRIPTS",
+   "match": true
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "transcripts",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "strasse",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "strasse",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "strasse",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "strasse",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "straße",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "straße",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "straße",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "straße",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "stra??e",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "stra??e",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "stra??e",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "stra??e",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "stra?e",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "files",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "files",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "files",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "ﬁles",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "café",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "café",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "café",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "café",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "café/menú.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "a?.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a?.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "a*.md",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "a*.md",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "a*.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "a*.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a*.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "?.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "?.md",
+   "match": true
+  },
+  {
+   "pattern": "?.md",
+   "path": "*.md",
+   "match": true
+  },
+  {
+   "pattern": "?.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "?.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a/**/d.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a/*/c/d.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a/**",
+   "path": "a/**/b",
+   "match": true
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "**/d.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "Notes [draft].md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "notes [*",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "notes [*",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "100%.md",
+   "match": true
+  },
+  {
+   "pattern": "100%.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "100%.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a,b.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "**/secret-*",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "*/secret-*.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": true
+  },
+  {
+   "pattern": "οδος",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "οδος",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "οδος",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "ΟΔΟΣ/ΣΟΦΟΣ.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "ᏣᎳᎩ",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "ꮳꮃꭹ",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "istanbul.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "İstanbul.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "Daily/2026-07-0?.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "Daily/*",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "a/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "a/b/d.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "daily/2026-*",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "**/**",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Projects/Private/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "PrivateNotes.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "TRANSCRIPTS",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "100%.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "x/secret/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "?.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "*.md",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "**",
+   "match": true
+  },
+  {
+   "pattern": "**/**",
+   "path": "a/**/b",
+   "match": true
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a/**/**/d.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "Projects/Private/x.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "x/secret/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "*/*",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "*/*",
+   "path": "a/**/b",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Projects/Private/x.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "PrivateNotes.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "TRANSCRIPTS",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "ﬁles/a.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "files/a.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "100%.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "x/secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "x/y/secret-1.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "x/secret/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "?.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "*.md",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "**",
+   "match": true
+  },
+  {
+   "pattern": "***",
+   "path": "a/**/b",
+   "match": true
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "a/b/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "a/x/c/d.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "a/***/d.md",
+   "path": "a/**/b",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "Private",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Private/Diary.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "private/diary.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Private/2026/Deep/Note.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "PrivateNotes.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "transcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Transcripts/Call.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "tranſcripts/call.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "TRANSCRIPTS",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Straße/Plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "STRASSE/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "strasse/plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Café/Menú.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "a.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "ab.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "abc.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Notes [draft].md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "a,b.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "secret-plan.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "İstanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "i̇stanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "istanbul.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Daily/2026-07-01.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": true
+  },
+  {
+   "pattern": "*a*",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "*a*",
+   "path": "a/**/b",
+   "match": true
+  },
+  {
+   "pattern": "**a",
+   "path": "Private",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Private/Diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "private/diary.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Private/2026/Deep/Note.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Projects/Private/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "PrivateNotes.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "transcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Transcripts/Call.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "tranſcripts/call.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "TRANSCRIPTS",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Straße/Plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "STRASSE/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "strasse/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "ﬁles/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "files/a.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Café/Menú.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "CAFÉ/MENÚ.MD",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "a.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "ab.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "abc.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "a/b/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**a",
+   "path": "a/x/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**a",
+   "path": "a/c/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**a",
+   "path": "a/b/d.md",
+   "match": true
+  },
+  {
+   "pattern": "**a",
+   "path": "Notes [draft].md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "100%.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "a,b.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "x/secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "secret-plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "x/y/secret-1.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "x/secret/plan.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "ΟΔΟΣ/σοφός.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "οδοσ/ΣΟΦΟΣ.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "ᏣᎳᎩ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "ꮳꮃꭹ/x.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "İstanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "i̇stanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "istanbul.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Daily/2026-07-01.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "Daily/2026-07-01/extra.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "?.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "*.md",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "**",
+   "match": false
+  },
+  {
+   "pattern": "**a",
+   "path": "a/**/b",
+   "match": true
+  }
+ ],
+ "normalize": [
+  {
+   "pattern": "Private",
+   "canonical": "Private",
+   "error": ""
+  },
+  {
+   "pattern": " Private ",
+   "canonical": "Private",
+   "error": ""
+  },
+  {
+   "pattern": "Private/",
+   "canonical": "Private",
+   "error": ""
+  },
+  {
+   "pattern": "Private//",
+   "canonical": "",
+   "error": "exclude pattern \"Private//\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "pattern": "/Private",
+   "canonical": "",
+   "error": "exclude pattern \"/Private\" must be relative to the vault"
+  },
+  {
+   "pattern": "",
+   "canonical": "",
+   "error": "exclude pattern \"\" is empty"
+  },
+  {
+   "pattern": "  ",
+   "canonical": "",
+   "error": "exclude pattern \"  \" is empty"
+  },
+  {
+   "pattern": "/",
+   "canonical": "",
+   "error": "exclude pattern \"/\" is empty"
+  },
+  {
+   "pattern": "a//b",
+   "canonical": "",
+   "error": "exclude pattern \"a//b\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "pattern": "a/./b",
+   "canonical": "",
+   "error": "exclude pattern \"a/./b\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "pattern": "a/../b",
+   "canonical": "",
+   "error": "exclude pattern \"a/../b\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "pattern": ".",
+   "canonical": "",
+   "error": "exclude pattern \".\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "pattern": "..",
+   "canonical": "",
+   "error": "exclude pattern \"..\" must not contain empty, \".\" or \"..\" path segments"
+  },
+  {
+   "pattern": "a\\b",
+   "canonical": "",
+   "error": "exclude pattern \"a\\\\b\" must separate folders with \"/\", not a backslash"
+  },
+  {
+   "pattern": "a/b/",
+   "canonical": "a/b",
+   "error": ""
+  },
+  {
+   "pattern": "**",
+   "canonical": "**",
+   "error": ""
+  },
+  {
+   "pattern": "\tPrivate/**\n",
+   "canonical": "Private/**",
+   "error": ""
+  },
+  {
+   "pattern": ".hidden",
+   "canonical": ".hidden",
+   "error": ""
+  },
+  {
+   "pattern": "a/.b",
+   "canonical": "a/.b",
+   "error": ""
+  },
+  {
+   "pattern": "Private/ ",
+   "canonical": "Private",
+   "error": ""
+  },
+  {
+   "pattern": "a\"b",
+   "canonical": "a\"b",
+   "error": ""
+  }
+ ]
+}

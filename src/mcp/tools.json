@@ -1,0 +1,674 @@
+[
+  {
+    "annotations": {
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": false,
+      "readOnlyHint": false
+    },
+    "description": "Add text at the end of a note, leaving the rest of it as it is. If the note is not empty and does not end in a newline, one newline (LF) is added first. Fails if the note changes while it is being written.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string",
+          "description": "Name of the vault, as list_vaults gives it"
+        },
+        "path": {
+          "type": "string",
+          "description": "Path of the note in the vault, with / between folders, for example Projects/Plan.md"
+        },
+        "text": {
+          "type": "string",
+          "description": "What to add at the end of the note"
+        }
+      },
+      "required": [
+        "vault",
+        "path",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "name": "append_to_note",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "description": "The name of the file without .md"
+        },
+        "content": {
+          "type": "string",
+          "description": "The text of the file exactly as it is, frontmatter included"
+        },
+        "revision": {
+          "type": "string",
+          "description": "Identifies this text: update_note needs it, and fails if the note has changed since"
+        },
+        "modified": {
+          "type": "string",
+          "description": "When the file was last changed, in UTC"
+        },
+        "tags": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Without the #; the tags of the frontmatter and those in the text"
+        },
+        "frontmatter": {
+          "type": "object",
+          "description": "The YAML properties at the top of the note; empty if there are none",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "vault",
+        "path",
+        "title",
+        "content",
+        "revision",
+        "modified",
+        "tags",
+        "frontmatter"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "annotations": {
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": false,
+      "readOnlyHint": false
+    },
+    "description": "Create a note, and any missing folders above it. Never replaces a note: fails if there is one at the path. path ends in .md.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string",
+          "description": "Name of the vault, as list_vaults gives it"
+        },
+        "path": {
+          "type": "string",
+          "description": "Path of the note in the vault, with / between folders, for example Projects/Plan.md"
+        },
+        "content": {
+          "type": "string",
+          "description": "The whole text of the note, frontmatter included"
+        }
+      },
+      "required": [
+        "vault",
+        "path",
+        "content"
+      ],
+      "additionalProperties": false
+    },
+    "name": "create_note",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "description": "The name of the file without .md"
+        },
+        "content": {
+          "type": "string",
+          "description": "The text of the file exactly as it is, frontmatter included"
+        },
+        "revision": {
+          "type": "string",
+          "description": "Identifies this text: update_note needs it, and fails if the note has changed since"
+        },
+        "modified": {
+          "type": "string",
+          "description": "When the file was last changed, in UTC"
+        },
+        "tags": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Without the #; the tags of the frontmatter and those in the text"
+        },
+        "frontmatter": {
+          "type": "object",
+          "description": "The YAML properties at the top of the note; empty if there are none",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "vault",
+        "path",
+        "title",
+        "content",
+        "revision",
+        "modified",
+        "tags",
+        "frontmatter"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "annotations": {
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false,
+      "readOnlyHint": true
+    },
+    "description": "Read a note. content is the text of the file exactly as stored, frontmatter its YAML properties as an object, and revision is what update_note needs.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string",
+          "description": "Name of the vault, as list_vaults gives it"
+        },
+        "path": {
+          "type": "string",
+          "description": "Path of the note in the vault, with / between folders, for example Projects/Plan.md"
+        }
+      },
+      "required": [
+        "vault",
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "name": "get_note",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "description": "The name of the file without .md"
+        },
+        "content": {
+          "type": "string",
+          "description": "The text of the file exactly as it is, frontmatter included"
+        },
+        "revision": {
+          "type": "string",
+          "description": "Identifies this text: update_note needs it, and fails if the note has changed since"
+        },
+        "modified": {
+          "type": "string",
+          "description": "When the file was last changed, in UTC"
+        },
+        "tags": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Without the #; the tags of the frontmatter and those in the text"
+        },
+        "frontmatter": {
+          "type": "object",
+          "description": "The YAML properties at the top of the note; empty if there are none",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "vault",
+        "path",
+        "title",
+        "content",
+        "revision",
+        "modified",
+        "tags",
+        "frontmatter"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "annotations": {
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false,
+      "readOnlyHint": true
+    },
+    "description": "List the notes of a vault, newest first, with their tags. folder limits the list to a folder and the folders in it, and tag to the notes with that tag (nested tags count: project matches project/alpha). A note changed in the last couple of seconds may not show yet.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": [
+            "null",
+            "integer"
+          ],
+          "description": "Maximum results, 1 to 100 (default 20)"
+        },
+        "offset": {
+          "type": "integer",
+          "description": "Zero-based result offset"
+        },
+        "vault": {
+          "type": "string",
+          "description": "Name of the vault, as list_vaults gives it"
+        },
+        "folder": {
+          "type": "string",
+          "description": "Only the notes in this folder and the folders in it, for example Projects/2026"
+        },
+        "tag": {
+          "type": "string",
+          "description": "Only the notes with this tag, for example project or #project"
+        }
+      },
+      "required": [
+        "vault"
+      ],
+      "additionalProperties": false
+    },
+    "name": "list_notes",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "notes": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string",
+                "description": "The name of the file without .md"
+              },
+              "modified": {
+                "type": "string",
+                "description": "When the file was last changed, in UTC"
+              },
+              "size": {
+                "type": "integer",
+                "description": "Bytes"
+              },
+              "tags": {
+                "type": [
+                  "null",
+                  "array"
+                ],
+                "items": {
+                  "type": "string"
+                },
+                "description": "Without the #; the tags of the frontmatter and those in the text"
+              }
+            },
+            "required": [
+              "path",
+              "title",
+              "modified",
+              "size",
+              "tags"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Newest first"
+        },
+        "total": {
+          "type": "integer",
+          "description": "How many notes match, on all the pages"
+        },
+        "next_offset": {
+          "type": [
+            "null",
+            "integer"
+          ],
+          "description": "The offset of the next page; null on the last"
+        }
+      },
+      "required": [
+        "notes",
+        "total",
+        "next_offset"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "annotations": {
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false,
+      "readOnlyHint": true
+    },
+    "description": "List the tags used by visible notes and how many notes use each tag. Searches every vault unless vault is given. Tags come from frontmatter and inline #tags; a changed note may take a couple of seconds to show.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string",
+          "description": "Name of the vault; all of them if left out"
+        }
+      },
+      "additionalProperties": false
+    },
+    "name": "list_tags",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "tags": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "vault": {
+                "type": "string"
+              },
+              "tag": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "integer",
+                "description": "Number of visible notes with this tag"
+              }
+            },
+            "required": [
+              "vault",
+              "tag",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Tags in alphabetical order, grouped by vault"
+        }
+      },
+      "required": [
+        "tags"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "annotations": {
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false,
+      "readOnlyHint": true
+    },
+    "description": "List the vaults, with the number of notes in each.",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false
+    },
+    "name": "list_vaults",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "vaults": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "integer",
+                "description": "How many notes the vault has"
+              }
+            },
+            "required": [
+              "name",
+              "notes"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "vaults"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "annotations": {
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false,
+      "readOnlyHint": true
+    },
+    "description": "Search the notes for words and \"quoted phrases\"; all of them must match, in the path or the text, ignoring case and accents. Optional tag narrows results to notes with that tag; nested tags count. Best matches first, with the first lines that match. Searches every vault unless vault is given. A note changed in the last couple of seconds may not show yet.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": [
+            "null",
+            "integer"
+          ],
+          "description": "Maximum results, 1 to 100 (default 20)"
+        },
+        "offset": {
+          "type": "integer",
+          "description": "Zero-based result offset"
+        },
+        "query": {
+          "type": "string",
+          "description": "Words, and \"quoted phrases\"; every one has to match, in the path or the text"
+        },
+        "vault": {
+          "type": "string",
+          "description": "Name of the vault to search; all of them if left out"
+        },
+        "tag": {
+          "type": "string",
+          "description": "Only notes with this tag; nested tags count, for example project matches project/alpha"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "name": "search_notes",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "hits": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "vault": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string",
+                "description": "The name of the file without .md"
+              },
+              "snippets": {
+                "type": [
+                  "null",
+                  "array"
+                ],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "line": {
+                      "type": "integer"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "line",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                },
+                "description": "The first lines of the note that have a term, as they are written, with their line numbers; none for a note found by its path alone"
+              }
+            },
+            "required": [
+              "vault",
+              "path",
+              "title",
+              "snippets"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Best first"
+        },
+        "total": {
+          "type": "integer",
+          "description": "How many notes match, on all the pages"
+        },
+        "next_offset": {
+          "type": [
+            "null",
+            "integer"
+          ],
+          "description": "The offset of the next page; null on the last"
+        }
+      },
+      "required": [
+        "hits",
+        "total",
+        "next_offset"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "annotations": {
+      "destructiveHint": true,
+      "idempotentHint": false,
+      "openWorldHint": false,
+      "readOnlyHint": false
+    },
+    "description": "Replace the whole text of a note. revision must be the one get_note returned: if the note has changed since, nothing is written and the call fails, and the note must be read again.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string",
+          "description": "Name of the vault, as list_vaults gives it"
+        },
+        "path": {
+          "type": "string",
+          "description": "Path of the note in the vault, with / between folders, for example Projects/Plan.md"
+        },
+        "content": {
+          "type": "string",
+          "description": "The whole new text of the note, frontmatter included"
+        },
+        "revision": {
+          "type": "string",
+          "description": "The revision that get_note gave"
+        }
+      },
+      "required": [
+        "vault",
+        "path",
+        "content",
+        "revision"
+      ],
+      "additionalProperties": false
+    },
+    "name": "update_note",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "vault": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "description": "The name of the file without .md"
+        },
+        "content": {
+          "type": "string",
+          "description": "The text of the file exactly as it is, frontmatter included"
+        },
+        "revision": {
+          "type": "string",
+          "description": "Identifies this text: update_note needs it, and fails if the note has changed since"
+        },
+        "modified": {
+          "type": "string",
+          "description": "When the file was last changed, in UTC"
+        },
+        "tags": {
+          "type": [
+            "null",
+            "array"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Without the #; the tags of the frontmatter and those in the text"
+        },
+        "frontmatter": {
+          "type": "object",
+          "description": "The YAML properties at the top of the note; empty if there are none",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "vault",
+        "path",
+        "title",
+        "content",
+        "revision",
+        "modified",
+        "tags",
+        "frontmatter"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

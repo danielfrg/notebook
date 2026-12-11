@@ -4,7 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    tags: ['v*']
+    tags: ["v*"]
   workflow_dispatch:
 
 permissions:
@@ -16,32 +16,7 @@ concurrency:
 
 jobs:
   checks:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
-        with:
-          go-version: '1.27.3'
-      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
-        with:
-          version: '10.28.0'
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version-file: .node-version
-          cache: pnpm
-          cache-dependency-path: frontend/pnpm-lock.yaml
-      - name: Check and build embedded server
-        run: |
-          pnpm --dir frontend install --frozen-lockfile
-          pnpm --dir frontend test
-          pnpm --dir frontend check
-          pnpm --dir frontend build
-          cp -R frontend/dist/. internal/web/dist/
-          test -s internal/web/dist/index.html
-          go test -race ./... -count=1
-          go vet ./...
-          CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o notebook ./cmd/notebook
+    uses: ./.github/workflows/ci.yml
 
   container:
     strategy:
@@ -76,13 +51,21 @@ jobs:
       ((github.event_name == 'push' &&
       (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))) ||
       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
-    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            arch: amd64
+          - runner: ubuntu-24.04-arm
+            arch: arm64
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 30
     permissions:
       contents: read
       packages: write
     concurrency:
-      group: publish-${{ github.ref }}
+      group: publish-${{ github.ref }}-${{ matrix.arch }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -111,8 +94,35 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
+      # Each platform is built on its own kind of machine: compiling Rust under emulation
+      # takes far too long. The smoke job's cache makes this a rebuild of nothing.
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         if: steps.ref.outputs.current == 'true'
+        with:
+          context: .
+          platforms: linux/${{ matrix.arch }}
+          push: true
+          tags: ghcr.io/danielfrg/notebook:sha-${{ github.sha }}-${{ matrix.arch }}
+          labels: org.opencontainers.image.licenses=Apache-2.0
+          build-args: VCS_REF=${{ github.sha }}
+          provenance: false
+          cache-from: type=gha,scope=smoke-${{ matrix.arch }}
+
+  manifest:
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@dbcb813823bdd20940b903addbd779551569679f # v4.6.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         id: meta
         with:
           images: ghcr.io/danielfrg/notebook
@@ -121,24 +131,21 @@ jobs:
             type=raw,value=sha-${{ github.sha }}
             type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
             type=semver,pattern={{version}}
-          labels: |
-            org.opencontainers.image.licenses=Apache-2.0
-      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
-        if: steps.ref.outputs.current == 'true'
-        id: image
-        with:
-          context: .
-          platforms: linux/amd64,linux/arm64
-          push: true
-          tags: ${{ steps.meta.outputs.tags }}
-          labels: ${{ steps.meta.outputs.labels }}
-          build-args: VCS_REF=${{ github.sha }}
-          cache-from: type=gha,scope=publish
-          cache-to: type=gha,scope=publish,mode=max
-      - name: Record published image
-        if: steps.ref.outputs.current == 'true'
+      - name: Join the platform images under the published tags
         env:
-          IMAGE_DIGEST: ${{ steps.image.outputs.digest }}
+          IMAGE: ghcr.io/danielfrg/notebook
           IMAGE_TAGS: ${{ steps.meta.outputs.tags }}
+          RELEASE_SHA: ${{ github.sha }}
         run: |
-          printf 'Image: `ghcr.io/danielfrg/notebook@%s`\n\nTags:\n```\n%s\n```\n' "$IMAGE_DIGEST" "$IMAGE_TAGS" >> "$GITHUB_STEP_SUMMARY"
+          if ! docker buildx imagetools inspect "$IMAGE:sha-$RELEASE_SHA-amd64" >/dev/null 2>&1; then
+            echo 'Nothing was published for this commit.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          tags=()
+          while IFS= read -r tag; do
+            [[ -n "$tag" ]] && tags+=(--tag "$tag")
+          done <<< "$IMAGE_TAGS"
+          docker buildx imagetools create "${tags[@]}" \
+            "$IMAGE:sha-$RELEASE_SHA-amd64" "$IMAGE:sha-$RELEASE_SHA-arm64"
+          digest=$(docker buildx imagetools inspect "$IMAGE:sha-$RELEASE_SHA" --format '{{.Manifest.Digest}}')
+          printf 'Image: `%s@%s`\n\nTags:\n```\n%s\n```\n' "$IMAGE" "$digest" "$IMAGE_TAGS" >> "$GITHUB_STEP_SUMMARY"

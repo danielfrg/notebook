@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": ["svelte", "vite/client", "node"],
+    "paths": {
+      "$lib": ["./resources/js/lib"],
+      "$lib/*": ["./resources/js/lib/*"]
+    }
+  },
+  "include": ["resources/js/**/*.ts", "resources/js/**/*.svelte", "vite.config.ts"]
+}

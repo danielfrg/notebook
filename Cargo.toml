@@ -1,0 +1,46 @@
+[package]
+name = "notebook"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+# Keep `app` as the library name when renaming the package.
+[lib]
+name = "app"
+
+[dependencies]
+axum = { version = "0.8", default-features = false }
+base64 = "0.23"
+bytes = "1"
+cap-std = "4"
+futures-util = { version = "0.3", default-features = false }
+getrandom = "0.4"
+hex = "0.4"
+http = "1"
+http-body = "1"
+http-body-util = "0.1"
+laravel-rust = "0.3"
+mimalloc = "0.1"
+saphyr-parser = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.11"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "rt", "sync", "time"] }
+tracing = "0.1"
+unicode-general-category = "1"
+unicode-normalization = "0.1"
+
+# Line tables keep panic and backtrace locations while making builds faster and binaries smaller.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+# Hashing megabytes of notes is far too slow without optimization, in tests too.
+[profile.dev.package.sha2]
+opt-level = 3
+
+[dev-dependencies]
+regex = "1"

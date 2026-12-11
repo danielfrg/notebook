@@ -1,0 +1,568 @@
+[
+ {
+  "path": {},
+  "valid": false,
+  "is_note": false,
+  "is_asset": false,
+  "title": {}
+ },
+ {
+  "path": {
+   "text": "Note.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "Folder/Note.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "a/b/c/d.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "d"
+  }
+ },
+ {
+  "path": {
+   "text": ".hidden.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": ".hidden"
+  }
+ },
+ {
+  "path": {
+   "text": "Folder/.hidden/Note.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "."
+  },
+  "valid": false,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "."
+  }
+ },
+ {
+  "path": {
+   "text": ".."
+  },
+  "valid": false,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": ".."
+  }
+ },
+ {
+  "path": {
+   "text": "../Note.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "Folder/../Note.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "/Note.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "Folder//Note.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "Folder/"
+  },
+  "valid": false,
+  "is_note": false,
+  "is_asset": false,
+  "title": {}
+ },
+ {
+  "path": {
+   "text": "./Note.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note"
+  }
+ },
+ {
+  "path": {
+   "text": "Folder\\Note.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Folder\\Note"
+  }
+ },
+ {
+  "path": {
+   "text": "Tab\tName.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Tab\tName"
+  }
+ },
+ {
+  "path": {
+   "text": "Line\nBreak.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Line\nBreak"
+  }
+ },
+ {
+  "path": {
+   "text": "Del.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Del"
+  }
+ },
+ {
+  "path": {
+   "text": "C1.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "C1"
+  }
+ },
+ {
+  "path": {
+   "text": "Nul\u0000.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Nul\u0000"
+  }
+ },
+ {
+  "path": {
+   "text": "Café/Ñandú.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Ñandú"
+  }
+ },
+ {
+  "path": {
+   "text": "emoji 🎉.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "emoji 🎉"
+  }
+ },
+ {
+  "path": {
+   "text": "Notes [draft] 100%, v2.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Notes [draft] 100%, v2"
+  }
+ },
+ {
+  "path": {
+   "hex": "ff2e6d64"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "hex": "ff"
+  }
+ },
+ {
+  "path": {
+   "hex": "61c32e6d64"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "hex": "61c3"
+  }
+ },
+ {
+  "path": {
+   "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+ },
+ {
+  "path": {
+   "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+  },
+  "valid": false,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+  }
+ },
+ {
+  "path": {
+   "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+ },
+ {
+  "path": {
+   "text": "ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/cd"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "cd"
+  }
+ },
+ {
+  "path": {
+   "text": "ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/ab/cde"
+  },
+  "valid": false,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "cde"
+  }
+ },
+ {
+  "path": {
+   "text": "Note.MD"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "Note.MD"
+  }
+ },
+ {
+  "path": {
+   "text": "Note.md "
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "Note.md "
+  }
+ },
+ {
+  "path": {
+   "text": " Note.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": " Note"
+  }
+ },
+ {
+  "path": {
+   "text": "Note..md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "Note."
+  }
+ },
+ {
+  "path": {
+   "text": "a/..b/c.md"
+  },
+  "valid": false,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "c"
+  }
+ },
+ {
+  "path": {
+   "text": "…/x.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "x"
+  }
+ },
+ {
+  "path": {
+   "text": "Folder.md/x"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "x"
+  }
+ },
+ {
+  "path": {
+   "text": "~/x.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "x"
+  }
+ },
+ {
+  "path": {
+   "text": "C:/x.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "x"
+  }
+ },
+ {
+  "path": {
+   "text": "Photo.PNG"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "Photo.PNG"
+  }
+ },
+ {
+  "path": {
+   "text": "a.jpg"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "a.jpg"
+  }
+ },
+ {
+  "path": {
+   "text": "a.jpeg"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "a.jpeg"
+  }
+ },
+ {
+  "path": {
+   "text": "a.gif"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "a.gif"
+  }
+ },
+ {
+  "path": {
+   "text": "a.webp"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "a.webp"
+  }
+ },
+ {
+  "path": {
+   "text": "a.avif"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "a.avif"
+  }
+ },
+ {
+  "path": {
+   "text": "a.svg"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "a.svg"
+  }
+ },
+ {
+  "path": {
+   "text": "a.png.md"
+  },
+  "valid": true,
+  "is_note": true,
+  "is_asset": false,
+  "title": {
+   "text": "a.png"
+  }
+ },
+ {
+  "path": {
+   "text": "a.md.png"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "a.md.png"
+  }
+ },
+ {
+  "path": {
+   "text": "png"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "png"
+  }
+ },
+ {
+  "path": {
+   "text": ".png"
+  },
+  "valid": false,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": ".png"
+  }
+ },
+ {
+  "path": {
+   "text": "a.txt"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": false,
+  "title": {
+   "text": "a.txt"
+  }
+ },
+ {
+  "path": {
+   "text": "a.Jpeg"
+  },
+  "valid": true,
+  "is_note": false,
+  "is_asset": true,
+  "title": {
+   "text": "a.Jpeg"
+  }
+ }
+]

@@ -1,0 +1,927 @@
+{
+ "exchanges": [
+  {
+   "name": "health",
+   "method": "GET",
+   "path": "/healthz",
+   "host": "notes.example.com",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "3"
+    ],
+    "Content-Type": [
+     "text/plain; charset=utf-8"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "ok\n"
+  },
+  {
+   "name": "ready",
+   "method": "GET",
+   "path": "/readyz",
+   "host": "notes.example.com",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "3"
+    ],
+    "Content-Type": [
+     "text/plain; charset=utf-8"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "ok\n"
+  },
+  {
+   "name": "vaults",
+   "method": "GET",
+   "path": "/api/vaults",
+   "host": "notes.example.com",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "62"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"readOnly\":true,\"vaults\":[{\"name\":\"notes\"},{\"name\":\"work\"}]}\n"
+  },
+  {
+   "name": "files",
+   "method": "GET",
+   "path": "/api/vaults/notes/files",
+   "host": "notes.example.com",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "355"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Etag": [
+     "\"aa1a8b1456ccec390feb9efab1f754af66b029356fadcab9126f0f879e2430ad\""
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"notes\":[{\"path\":\"Private/Diary.md\",\"size\":22,\"modified\":\"2026-07-10T12:00:20Z\"},{\"path\":\"Welcome.md\",\"size\":26,\"modified\":\"2026-07-10T12:00:10Z\"}],\"assets\":[{\"path\":\"Attachments/pixel.png\",\"size\":70,\"modified\":\"2026-07-10T12:00:30Z\"}],\"folders\":[\"Attachments\",\"Private\"],\"fingerprint\":\"aa1a8b1456ccec390feb9efab1f754af66b029356fadcab9126f0f879e2430ad\"}\n"
+  },
+  {
+   "name": "note",
+   "method": "GET",
+   "path": "/api/vaults/notes/note?path=Welcome.md",
+   "host": "notes.example.com",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "186"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"path\":\"Welcome.md\",\"content\":\"# Welcome\\n\\nA plan. #start\\n\",\"revision\":\"631203877498f84c2d7aca70dd40e9eff995ff1f3aef0b976f6b9e08ca426564\",\"size\":26,\"modified\":\"2026-07-10T12:00:10Z\"}\n"
+  },
+  {
+   "name": "search",
+   "method": "GET",
+   "path": "/api/vaults/notes/search?q=plan",
+   "host": "notes.example.com",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "286"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"hits\":[{\"path\":\"Private/Diary.md\",\"title\":\"Diary\",\"score\":1,\"modified\":\"2026-07-10T12:00:20Z\",\"snippets\":[{\"line\":1,\"text\":\"ExcludedSentinel plan\"}]},{\"path\":\"Welcome.md\",\"title\":\"Welcome\",\"score\":1,\"modified\":\"2026-07-10T12:00:10Z\",\"snippets\":[{\"line\":3,\"text\":\"A plan. #start\"}]}]}\n"
+  },
+  {
+   "name": "raw",
+   "method": "GET",
+   "path": "/api/vaults/notes/raw?path=Attachments/pixel.png",
+   "host": "notes.example.com",
+   "status": 200,
+   "response_headers": {
+    "Accept-Ranges": [
+     "bytes"
+    ],
+    "Cache-Control": [
+     "no-cache"
+    ],
+    "Content-Length": [
+     "70"
+    ],
+    "Content-Security-Policy": [
+     "sandbox"
+    ],
+    "Content-Type": [
+     "image/png"
+    ],
+    "Last-Modified": [
+     "Fri, 10 Jul 2026 12:00:30 GMT"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ],
+    "X-Content-Type-Options": [
+     "nosniff"
+    ]
+   },
+   "response_base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=="
+  },
+  {
+   "name": "save",
+   "method": "PUT",
+   "path": "/api/vaults/notes/note?path=Welcome.md",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"content\":\"# Welcome\\n\\nA plan. #start\\nmore\\n\",\"revision\":\"631203877498f84c2d7aca70dd40e9eff995ff1f3aef0b976f6b9e08ca426564\"}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "create",
+   "method": "POST",
+   "path": "/api/vaults/notes/notes",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"path\":\"New.md\",\"content\":\"new\\n\"}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "folder",
+   "method": "POST",
+   "path": "/api/vaults/notes/folders",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"path\":\"Folder\"}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "move",
+   "method": "POST",
+   "path": "/api/vaults/notes/move",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{\"from\":\"Welcome.md\",\"to\":\"Moved.md\"}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "delete",
+   "method": "DELETE",
+   "path": "/api/vaults/work/entry?path=Plan.md",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ]
+   ],
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "save without the header",
+   "method": "PUT",
+   "path": "/api/vaults/notes/note?path=Welcome.md",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "save from another origin",
+   "method": "PUT",
+   "path": "/api/vaults/notes/note?path=Welcome.md",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Origin",
+     "https://other.example.com"
+    ]
+   ],
+   "body": "{}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "save to an unknown vault",
+   "method": "PUT",
+   "path": "/api/vaults/nope/note?path=Welcome.md",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "post to an unknown path",
+   "method": "POST",
+   "path": "/api/nothing",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "X-Notebook",
+     "1"
+    ],
+    [
+     "Content-Type",
+     "application/json"
+    ]
+   ],
+   "body": "{}",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "77"
+    ],
+    "Content-Type": [
+     "application/problem+json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"title\":\"Method Not Allowed\",\"status\":405,\"detail\":\"Notebook is read-only\"}\n"
+  },
+  {
+   "name": "options",
+   "method": "OPTIONS",
+   "path": "/api/vaults/notes/note?path=Welcome.md",
+   "host": "notes.example.com",
+   "status": 405,
+   "response_headers": {
+    "Allow": [
+     "GET, HEAD, PUT"
+    ],
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "19"
+    ],
+    "Content-Type": [
+     "text/plain; charset=utf-8"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ],
+    "X-Content-Type-Options": [
+     "nosniff"
+    ]
+   },
+   "response_body": "Method Not Allowed\n"
+  },
+  {
+   "name": "mcp: initialize",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{},\"clientInfo\":{\"name\":\"recorder\",\"version\":\"1\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "176"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"capabilities\":{\"logging\":{},\"tools\":{\"listChanged\":true}},\"protocolVersion\":\"2025-06-18\",\"serverInfo\":{\"name\":\"notebook\",\"version\":\"0.1.0\"}}}"
+  },
+  {
+   "name": "mcp: tools list",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":3,\"method\":\"tools/list\"}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"ttlMs\":0,\"cacheScope\":\"public\",\"tools\":[{\"annotations\":{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":true},\"description\":\"Read a note. content is the text of the file exactly as stored, frontmatter its YAML properties as an object, and revision is what update_note needs.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"vault\":{\"type\":\"string\",\"description\":\"Name of the vault, as list_vaults gives it\"},\"path\":{\"type\":\"string\",\"description\":\"Path of the note in the vault, with / between folders, for example Projects/Plan.md\"}},\"required\":[\"vault\",\"path\"],\"additionalProperties\":false},\"name\":\"get_note\",\"outputSchema\":{\"type\":\"object\",\"properties\":{\"vault\":{\"type\":\"string\"},\"path\":{\"type\":\"string\"},\"title\":{\"type\":\"string\",\"description\":\"The name of the file without .md\"},\"content\":{\"type\":\"string\",\"description\":\"The text of the file exactly as it is, frontmatter included\"},\"revision\":{\"type\":\"string\",\"description\":\"Identifies this text: update_note needs it, and fails if the note has changed since\"},\"modified\":{\"type\":\"string\",\"description\":\"When the file was last changed, in UTC\"},\"tags\":{\"type\":[\"null\",\"array\"],\"items\":{\"type\":\"string\"},\"description\":\"Without the #; the tags of the frontmatter and those in the text\"},\"frontmatter\":{\"type\":\"object\",\"description\":\"The YAML properties at the top of the note; empty if there are none\",\"additionalProperties\":true}},\"required\":[\"vault\",\"path\",\"title\",\"content\",\"revision\",\"modified\",\"tags\",\"frontmatter\"],\"additionalProperties\":false}},{\"annotations\":{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":true},\"description\":\"List the notes of a vault, newest first, with their tags. folder limits the list to a folder and the folders in it, and tag to the notes with that tag (nested tags count: project matches project/alpha). A note changed in the last couple of seconds may not show yet.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"limit\":{\"type\":[\"null\",\"integer\"],\"description\":\"Maximum results, 1 to 100 (default 20)\"},\"offset\":{\"type\":\"integer\",\"description\":\"Zero-based result offset\"},\"vault\":{\"type\":\"string\",\"description\":\"Name of the vault, as list_vaults gives it\"},\"folder\":{\"type\":\"string\",\"description\":\"Only the notes in this folder and the folders in it, for example Projects/2026\"},\"tag\":{\"type\":\"string\",\"description\":\"Only the notes with this tag, for example project or #project\"}},\"required\":[\"vault\"],\"additionalProperties\":false},\"name\":\"list_notes\",\"outputSchema\":{\"type\":\"object\",\"properties\":{\"notes\":{\"type\":[\"null\",\"array\"],\"items\":{\"type\":\"object\",\"properties\":{\"path\":{\"type\":\"string\"},\"title\":{\"type\":\"string\",\"description\":\"The name of the file without .md\"},\"modified\":{\"type\":\"string\",\"description\":\"When the file was last changed, in UTC\"},\"size\":{\"type\":\"integer\",\"description\":\"Bytes\"},\"tags\":{\"type\":[\"null\",\"array\"],\"items\":{\"type\":\"string\"},\"description\":\"Without the #; the tags of the frontmatter and those in the text\"}},\"required\":[\"path\",\"title\",\"modified\",\"size\",\"tags\"],\"additionalProperties\":false},\"description\":\"Newest first\"},\"total\":{\"type\":\"integer\",\"description\":\"How many notes match, on all the pages\"},\"next_offset\":{\"type\":[\"null\",\"integer\"],\"description\":\"The offset of the next page; null on the last\"}},\"required\":[\"notes\",\"total\",\"next_offset\"],\"additionalProperties\":false}},{\"annotations\":{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":true},\"description\":\"List the tags used by visible notes and how many notes use each tag. Searches every vault unless vault is given. Tags come from frontmatter and inline #tags; a changed note may take a couple of seconds to show.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"vault\":{\"type\":\"string\",\"description\":\"Name of the vault; all of them if left out\"}},\"additionalProperties\":false},\"name\":\"list_tags\",\"outputSchema\":{\"type\":\"object\",\"properties\":{\"tags\":{\"type\":[\"null\",\"array\"],\"items\":{\"type\":\"object\",\"properties\":{\"vault\":{\"type\":\"string\"},\"tag\":{\"type\":\"string\"},\"notes\":{\"type\":\"integer\",\"description\":\"Number of visible notes with this tag\"}},\"required\":[\"vault\",\"tag\",\"notes\"],\"additionalProperties\":false},\"description\":\"Tags in alphabetical order, grouped by vault\"}},\"required\":[\"tags\"],\"additionalProperties\":false}},{\"annotations\":{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":true},\"description\":\"List the vaults, with the number of notes in each.\",\"inputSchema\":{\"type\":\"object\",\"additionalProperties\":false},\"name\":\"list_vaults\",\"outputSchema\":{\"type\":\"object\",\"properties\":{\"vaults\":{\"type\":[\"null\",\"array\"],\"items\":{\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\"},\"notes\":{\"type\":\"integer\",\"description\":\"How many notes the vault has\"}},\"required\":[\"name\",\"notes\"],\"additionalProperties\":false}}},\"required\":[\"vaults\"],\"additionalProperties\":false}},{\"annotations\":{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":true},\"description\":\"Search the notes for words and \\\"quoted phrases\\\"; all of them must match, in the path or the text, ignoring case and accents. Optional tag narrows results to notes with that tag; nested tags count. Best matches first, with the first lines that match. Searches every vault unless vault is given. A note changed in the last couple of seconds may not show yet.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"limit\":{\"type\":[\"null\",\"integer\"],\"description\":\"Maximum results, 1 to 100 (default 20)\"},\"offset\":{\"type\":\"integer\",\"description\":\"Zero-based result offset\"},\"query\":{\"type\":\"string\",\"description\":\"Words, and \\\"quoted phrases\\\"; every one has to match, in the path or the text\"},\"vault\":{\"type\":\"string\",\"description\":\"Name of the vault to search; all of them if left out\"},\"tag\":{\"type\":\"string\",\"description\":\"Only notes with this tag; nested tags count, for example project matches project/alpha\"}},\"required\":[\"query\"],\"additionalProperties\":false},\"name\":\"search_notes\",\"outputSchema\":{\"type\":\"object\",\"properties\":{\"hits\":{\"type\":[\"null\",\"array\"],\"items\":{\"type\":\"object\",\"properties\":{\"vault\":{\"type\":\"string\"},\"path\":{\"type\":\"string\"},\"title\":{\"type\":\"string\",\"description\":\"The name of the file without .md\"},\"snippets\":{\"type\":[\"null\",\"array\"],\"items\":{\"type\":\"object\",\"properties\":{\"line\":{\"type\":\"integer\"},\"text\":{\"type\":\"string\"}},\"required\":[\"line\",\"text\"],\"additionalProperties\":false},\"description\":\"The first lines of the note that have a term, as they are written, with their line numbers; none for a note found by its path alone\"}},\"required\":[\"vault\",\"path\",\"title\",\"snippets\"],\"additionalProperties\":false},\"description\":\"Best first\"},\"total\":{\"type\":\"integer\",\"description\":\"How many notes match, on all the pages\"},\"next_offset\":{\"type\":[\"null\",\"integer\"],\"description\":\"The offset of the next page; null on the last\"}},\"required\":[\"hits\",\"total\",\"next_offset\"],\"additionalProperties\":false}}]}}"
+  },
+  {
+   "name": "mcp list_vaults: all",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":101,\"method\":\"tools/call\",\"params\":{\"name\":\"list_vaults\",\"arguments\":{}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "240"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":101,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"vaults\\\":[{\\\"name\\\":\\\"notes\\\",\\\"notes\\\":1},{\\\"name\\\":\\\"work\\\",\\\"notes\\\":1}]}\"}],\"structuredContent\":{\"vaults\":[{\"name\":\"notes\",\"notes\":1},{\"name\":\"work\",\"notes\":1}]}}}"
+  },
+  {
+   "name": "mcp get_note: read",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":102,\"method\":\"tools/call\",\"params\":{\"name\":\"get_note\",\"arguments\":{\"vault\":\"notes\",\"path\":\"Welcome.md\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "615"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":102,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"content\\\":\\\"# Welcome\\\\n\\\\nA plan. #start\\\\n\\\",\\\"frontmatter\\\":{},\\\"modified\\\":\\\"2026-07-10T12:00:10Z\\\",\\\"path\\\":\\\"Welcome.md\\\",\\\"revision\\\":\\\"631203877498f84c2d7aca70dd40e9eff995ff1f3aef0b976f6b9e08ca426564\\\",\\\"tags\\\":[\\\"start\\\"],\\\"title\\\":\\\"Welcome\\\",\\\"vault\\\":\\\"notes\\\"}\"}],\"structuredContent\":{\"content\":\"# Welcome\\n\\nA plan. #start\\n\",\"frontmatter\":{},\"modified\":\"2026-07-10T12:00:10Z\",\"path\":\"Welcome.md\",\"revision\":\"631203877498f84c2d7aca70dd40e9eff995ff1f3aef0b976f6b9e08ca426564\",\"tags\":[\"start\"],\"title\":\"Welcome\",\"vault\":\"notes\"}}}"
+  },
+  {
+   "name": "mcp get_note: excluded",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":103,\"method\":\"tools/call\",\"params\":{\"name\":\"get_note\",\"arguments\":{\"vault\":\"notes\",\"path\":\"Private/Diary.md\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "104"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":103,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"Note not found\"}],\"isError\":true}}"
+  },
+  {
+   "name": "mcp search_notes: search",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":104,\"method\":\"tools/call\",\"params\":{\"name\":\"search_notes\",\"arguments\":{\"query\":\"plan\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "612"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":104,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"hits\\\":[{\\\"path\\\":\\\"Plan.md\\\",\\\"snippets\\\":[{\\\"line\\\":1,\\\"text\\\":\\\"Work plan\\\"}],\\\"title\\\":\\\"Plan\\\",\\\"vault\\\":\\\"work\\\"},{\\\"path\\\":\\\"Welcome.md\\\",\\\"snippets\\\":[{\\\"line\\\":3,\\\"text\\\":\\\"A plan. #start\\\"}],\\\"title\\\":\\\"Welcome\\\",\\\"vault\\\":\\\"notes\\\"}],\\\"next_offset\\\":null,\\\"total\\\":2}\"}],\"structuredContent\":{\"hits\":[{\"path\":\"Plan.md\",\"snippets\":[{\"line\":1,\"text\":\"Work plan\"}],\"title\":\"Plan\",\"vault\":\"work\"},{\"path\":\"Welcome.md\",\"snippets\":[{\"line\":3,\"text\":\"A plan. #start\"}],\"title\":\"Welcome\",\"vault\":\"notes\"}],\"next_offset\":null,\"total\":2}}}"
+  },
+  {
+   "name": "mcp create_note: create",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":105,\"method\":\"tools/call\",\"params\":{\"name\":\"create_note\",\"arguments\":{\"vault\":\"notes\",\"path\":\"Agent.md\",\"content\":\"x\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "91"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":105,\"error\":{\"code\":-32602,\"message\":\"unknown tool \\\"create_note\\\"\"}}"
+  },
+  {
+   "name": "mcp update_note: update",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":106,\"method\":\"tools/call\",\"params\":{\"name\":\"update_note\",\"arguments\":{\"vault\":\"notes\",\"path\":\"Welcome.md\",\"content\":\"x\",\"revision\":\"631203877498f84c2d7aca70dd40e9eff995ff1f3aef0b976f6b9e08ca426564\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "91"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":106,\"error\":{\"code\":-32602,\"message\":\"unknown tool \\\"update_note\\\"\"}}"
+  },
+  {
+   "name": "mcp append_to_note: append",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":107,\"method\":\"tools/call\",\"params\":{\"name\":\"append_to_note\",\"arguments\":{\"vault\":\"notes\",\"path\":\"Welcome.md\",\"text\":\"x\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "94"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":107,\"error\":{\"code\":-32602,\"message\":\"unknown tool \\\"append_to_note\\\"\"}}"
+  },
+  {
+   "name": "mcp append_to_note: append nothing",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "localhost",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":108,\"method\":\"tools/call\",\"params\":{\"name\":\"append_to_note\",\"arguments\":{\"vault\":\"notes\",\"path\":\"Welcome.md\",\"text\":\"\"}}}",
+   "status": 200,
+   "response_headers": {
+    "Cache-Control": [
+     "no-cache, no-transform"
+    ],
+    "Content-Length": [
+     "94"
+    ],
+    "Content-Type": [
+     "application/json"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ]
+   },
+   "response_body": "{\"jsonrpc\":\"2.0\",\"id\":108,\"error\":{\"code\":-32602,\"message\":\"unknown tool \\\"append_to_note\\\"\"}}"
+  },
+  {
+   "name": "mcp from a host that is not allowed",
+   "method": "POST",
+   "path": "/mcp",
+   "host": "notes.example.com",
+   "headers": [
+    [
+     "Content-Type",
+     "application/json"
+    ],
+    [
+     "Accept",
+     "application/json, text/event-stream"
+    ]
+   ],
+   "body": "{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"ping\"}",
+   "status": 403,
+   "response_headers": {
+    "Cache-Control": [
+     "no-store"
+    ],
+    "Content-Length": [
+     "24"
+    ],
+    "Content-Type": [
+     "text/plain; charset=utf-8"
+    ],
+    "Referrer-Policy": [
+     "no-referrer"
+    ],
+    "X-Content-Type-Options": [
+     "nosniff"
+    ]
+   },
+   "response_body": "MCP host is not allowed\n"
+  }
+ ],
+ "order": [
+  "notes",
+  "work"
+ ],
+ "settings": {
+  "mcp_allowed_hosts": null,
+  "mcp_exclude": {
+   "notes": [
+    "Private"
+   ]
+  },
+  "mcp_write": true,
+  "readonly": true
+ },
+ "vaults": {
+  "notes": [
+   {
+    "path": "Welcome.md",
+    "type": "file",
+    "text": "# Welcome\n\nA plan. #start\n",
+    "seconds": 10
+   },
+   {
+    "path": "Private/Diary.md",
+    "type": "file",
+    "text": "ExcludedSentinel plan\n",
+    "seconds": 20
+   },
+   {
+    "path": "Attachments/pixel.png",
+    "type": "file",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==",
+    "seconds": 30
+   }
+  ],
+  "work": [
+   {
+    "path": "Plan.md",
+    "type": "file",
+    "text": "Work plan\n",
+    "seconds": 40
+   }
+  ]
+ }
+}

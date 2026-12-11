@@ -1,0 +1,250 @@
+{
+ "queries": [
+  {
+   "query": "",
+   "terms": []
+  },
+  {
+   "query": "   ",
+   "terms": []
+  },
+  {
+   "query": "plan",
+   "terms": [
+    "plan"
+   ]
+  },
+  {
+   "query": "Plan ROADMAP",
+   "terms": [
+    "plan",
+    "roadmap"
+   ]
+  },
+  {
+   "query": "\"quarterly plan\"",
+   "terms": [
+    "quarterly plan"
+   ]
+  },
+  {
+   "query": "\"quarterly   plan\" costs",
+   "terms": [
+    "quarterly plan",
+    "costs"
+   ]
+  },
+  {
+   "query": "\"open quote runs on",
+   "terms": [
+    "open quote runs on"
+   ]
+  },
+  {
+   "query": "a\"b c\"d",
+   "terms": [
+    "a",
+    "b c",
+    "d"
+   ]
+  },
+  {
+   "query": "\"\"",
+   "terms": []
+  },
+  {
+   "query": "\" \"",
+   "terms": []
+  },
+  {
+   "query": "café CAFE café",
+   "terms": [
+    "cafe"
+   ]
+  },
+  {
+   "query": "plan plan",
+   "terms": [
+    "plan"
+   ]
+  },
+  {
+   "query": "tab\tseparated\nwords",
+   "terms": [
+    "tab",
+    "separated",
+    "words"
+   ]
+  },
+  {
+   "query": "nbsp space",
+   "terms": [
+    "nbsp",
+    "space"
+   ]
+  },
+  {
+   "query": "ideographic　space",
+   "terms": [
+    "ideographic",
+    "space"
+   ]
+  },
+  {
+   "query": "\"  padded  \"",
+   "terms": [
+    "padded"
+   ]
+  },
+  {
+   "query": "Ñandú",
+   "terms": [
+    "nandu"
+   ]
+  },
+  {
+   "query": "x \"\" y",
+   "terms": [
+    "x",
+    "y"
+   ]
+  },
+  {
+   "query": "é",
+   "terms": [
+    "e"
+   ]
+  },
+  {
+   "query": "́",
+   "terms": []
+  },
+  {
+   "query": "#tag",
+   "terms": [
+    "#tag"
+   ]
+  },
+  {
+   "query": "a/b",
+   "terms": [
+    "a/b"
+   ]
+  },
+  {
+   "query": "\"",
+   "terms": []
+  },
+  {
+   "query": "\"\"\"",
+   "terms": []
+  }
+ ],
+ "snippets": [
+  {
+   "line": "  short line with needle  ",
+   "term": "needle",
+   "text": "short line with needle",
+   "at": 18,
+   "length": 6
+  },
+  {
+   "line": "lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet needlelorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet ",
+   "term": "needle",
+   "text": "dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet needlelorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolo",
+   "at": 324,
+   "length": 6
+  },
+  {
+   "line": "needle lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet ",
+   "term": "needle",
+   "text": "needle lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lore",
+   "at": 0,
+   "length": 6
+  },
+  {
+   "line": "lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet  needle",
+   "term": "needle",
+   "text": "met lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet  needle",
+   "at": 649,
+   "length": 6
+  },
+  {
+   "line": "ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café Needle ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé",
+   "term": "needle",
+   "text": "ndú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café ñandú café Needle ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé ünïcödé",
+   "at": 330,
+   "length": 6
+  },
+  {
+   "line": "한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 needle 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트",
+   "term": "needle",
+   "text": "한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 한글 needle 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트 텍스트",
+   "at": 1520,
+   "length": 6
+  },
+  {
+   "line": "é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é needle ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä",
+   "term": "needle",
+   "text": "é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é é needle ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä ä",
+   "at": 240,
+   "length": 6
+  },
+  {
+   "line": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxneedle",
+   "term": "needle",
+   "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxneedle",
+   "at": 199,
+   "length": 6
+  },
+  {
+   "line": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxneedle",
+   "term": "needle",
+   "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxneedle",
+   "at": 194,
+   "length": 6
+  },
+  {
+   "line": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxneedle",
+   "term": "needle",
+   "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxneedle",
+   "at": 195,
+   "length": 6
+  },
+  {
+   "line": "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééCAFÉéééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+   "term": "cafe",
+   "text": "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééCAFÉéééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+   "at": 300,
+   "length": 4
+  },
+  {
+   "line": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term  b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b",
+   "term": "long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term",
+   "text": "long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term long term",
+   "at": 300,
+   "length": 249
+  },
+  {
+   "line": "🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉needle🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉",
+   "term": "needle",
+   "text": "🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉needle🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉",
+   "at": 600,
+   "length": 6
+  },
+  {
+   "line": "ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ needle ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ",
+   "term": "needle",
+   "text": "ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ ǅ needle ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ ﬁ",
+   "at": 330,
+   "length": 6
+  },
+  {
+   "line": "                                                                                                                                                      needle                                                                                                                                                      ",
+   "term": "needle",
+   "text": "needle",
+   "at": 150,
+   "length": 6
+  }
+ ]
+}

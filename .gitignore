@@ -1,54 +1,38 @@
-# Local configuration and credentials
+*.log
+.DS_Store
 .env
-.env.*
-!.env.example
+.env.backup
+.env.production
+/.cargo/config.local.toml
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vite
+/.vscode
+/.zed
+/bootstrap/ssr
+/node_modules
+/public/build
+/public/hot
+/resources/views/preferences.html
+/storage/framework/sessions/
+/target
+Thumbs.db
 *.pem
 *.key
 *.p12
-
-# Go
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-*.test
-*.out
-*.coverprofile
-coverage.*
-!coverage.go
-go.work
-go.work.sum
-
-# Frontend (Node, TypeScript, Vite)
-node_modules/
-/frontend/dist/
-/frontend/.vite/
 *.tsbuildinfo
 .pnpm-store/
-/frontend/test-results/
-/frontend/playwright-report/
-
-# Embedded frontend build output
-/internal/web/dist/*
-!/internal/web/dist/.keep
 
 # Local agent work and design tooling
 .impeccable/
 .impeccable-live.json
 .impeccable-live/
-/frontend/src/lib/impeccable/ImpeccableLiveRoot.svelte
-/frontend/src/lib/impeccable/__runtime.js
-/frontend/src/lib/impeccable/[0-9a-f]*/
-/frontend/plugins/impeccable-live.client.ts
 .worktrees/
 /docs/plans/
 /docs/specs/
 /docs/*report*.md
 
-# OS
-.DS_Store
-
-# App specific (binary, data, local config: keep this section last)
-/notebook
+# Local vaults (keep this section last)
 /vaults/
